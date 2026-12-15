@@ -1,0 +1,163 @@
+﻿case,block,words,together
+main_N10_t048,obedience,impero servio seruio oboedio obtempero,50
+main_N10_t048,with_seruitus,impero servio seruio oboedio obtempero seruitus,33
+main_N10_t048,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,33
+main_N10_t048,without_variants,impero oboedio obtempero,50
+main_N10_t048,imperium_group,imperium dominatio seruitium,27
+main_N10_t048,service_freedom,seruitus seruitium libertas,3
+main_N15_t043,obedience,impero servio seruio oboedio obtempero,49
+main_N15_t043,with_seruitus,impero servio seruio oboedio obtempero seruitus,49
+main_N15_t043,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,48
+main_N15_t043,without_variants,impero oboedio obtempero,49
+main_N15_t043,imperium_group,imperium dominatio seruitium,47
+main_N15_t043,service_freedom,seruitus seruitium libertas,0
+main_N20_t042,obedience,impero servio seruio oboedio obtempero,50
+main_N20_t042,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N20_t042,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,50
+main_N20_t042,without_variants,impero oboedio obtempero,50
+main_N20_t042,imperium_group,imperium dominatio seruitium,41
+main_N20_t042,service_freedom,seruitus seruitium libertas,0
+main_N10_knn5,obedience,impero servio seruio oboedio obtempero,28
+main_N10_knn5,with_seruitus,impero servio seruio oboedio obtempero seruitus,28
+main_N10_knn5,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,28
+main_N10_knn5,without_variants,impero oboedio obtempero,28
+main_N10_knn5,imperium_group,imperium dominatio seruitium,44
+main_N10_knn5,service_freedom,seruitus seruitium libertas,0
+main_N15_knn10,obedience,impero servio seruio oboedio obtempero,50
+main_N15_knn10,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N15_knn10,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,50
+main_N15_knn10,without_variants,impero oboedio obtempero,50
+main_N15_knn10,imperium_group,imperium dominatio seruitium,49
+main_N15_knn10,service_freedom,seruitus seruitium libertas,0
+main_N20_knn12,obedience,impero servio seruio oboedio obtempero,49
+main_N20_knn12,with_seruitus,impero servio seruio oboedio obtempero seruitus,48
+main_N20_knn12,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,48
+main_N20_knn12,without_variants,impero oboedio obtempero,49
+main_N20_knn12,imperium_group,imperium dominatio seruitium,41
+main_N20_knn12,service_freedom,seruitus seruitium libertas,3
+main_N15_t044,obedience,impero servio seruio oboedio obtempero,49
+main_N15_t044,with_seruitus,impero servio seruio oboedio obtempero seruitus,49
+main_N15_t044,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,49
+main_N15_t044,without_variants,impero oboedio obtempero,49
+main_N15_t044,imperium_group,imperium dominatio seruitium,48
+main_N15_t044,service_freedom,seruitus seruitium libertas,0
+main_N15_t043_omit_servio,obedience,impero seruio oboedio obtempero,48
+main_N15_t043_omit_servio,with_seruitus,impero seruio oboedio obtempero seruitus,46
+main_N15_t043_omit_servio,with_subdo,impero seruio oboedio obtempero seruitus subdo,45
+main_N15_t043_omit_servio,without_variants,impero oboedio obtempero,48
+main_N15_t043_omit_servio,imperium_group,imperium dominatio seruitium,42
+main_N15_t043_omit_servio,service_freedom,seruitus seruitium libertas,1
+main_N15_knn10_omit_servio,obedience,impero seruio oboedio obtempero,48
+main_N15_knn10_omit_servio,with_seruitus,impero seruio oboedio obtempero seruitus,47
+main_N15_knn10_omit_servio,with_subdo,impero seruio oboedio obtempero seruitus subdo,46
+main_N15_knn10_omit_servio,without_variants,impero oboedio obtempero,48
+main_N15_knn10_omit_servio,imperium_group,imperium dominatio seruitium,38
+main_N15_knn10_omit_servio,service_freedom,seruitus seruitium libertas,6
+main_N15_t043_omit_seruio,obedience,impero servio oboedio obtempero,49
+main_N15_t043_omit_seruio,with_seruitus,impero servio oboedio obtempero seruitus,49
+main_N15_t043_omit_seruio,with_subdo,impero servio oboedio obtempero seruitus subdo,49
+main_N15_t043_omit_seruio,without_variants,impero oboedio obtempero,49
+main_N15_t043_omit_seruio,imperium_group,imperium dominatio seruitium,40
+main_N15_t043_omit_seruio,service_freedom,seruitus seruitium libertas,0
+main_N15_knn10_omit_seruio,obedience,impero servio oboedio obtempero,48
+main_N15_knn10_omit_seruio,with_seruitus,impero servio oboedio obtempero seruitus,48
+main_N15_knn10_omit_seruio,with_subdo,impero servio oboedio obtempero seruitus subdo,47
+main_N15_knn10_omit_seruio,without_variants,impero oboedio obtempero,48
+main_N15_knn10_omit_seruio,imperium_group,imperium dominatio seruitium,38
+main_N15_knn10_omit_seruio,service_freedom,seruitus seruitium libertas,8
+main_N15_t043_rare,obedience,impero servio seruio oboedio obtempero,49
+main_N15_t043_rare,with_seruitus,impero servio seruio oboedio obtempero seruitus,48
+main_N15_t043_rare,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,38
+main_N15_t043_rare,without_variants,impero oboedio obtempero,49
+main_N15_t043_rare,imperium_group,imperium dominatio seruitium,49
+main_N15_t043_rare,service_freedom,seruitus seruitium libertas,0
+main_N15_knn10_rare,obedience,impero servio seruio oboedio obtempero,50
+main_N15_knn10_rare,with_seruitus,impero servio seruio oboedio obtempero seruitus,47
+main_N15_knn10_rare,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,46
+main_N15_knn10_rare,without_variants,impero oboedio obtempero,50
+main_N15_knn10_rare,imperium_group,imperium dominatio seruitium,49
+main_N15_knn10_rare,service_freedom,seruitus seruitium libertas,0
+main_N10_t043,obedience,impero servio seruio oboedio obtempero,50
+main_N10_t043,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N10_t043,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,46
+main_N10_t043,without_variants,impero oboedio obtempero,50
+main_N10_t043,imperium_group,imperium dominatio seruitium,31
+main_N10_t043,service_freedom,seruitus seruitium libertas,3
+main_N20_t043,obedience,impero servio seruio oboedio obtempero,49
+main_N20_t043,with_seruitus,impero servio seruio oboedio obtempero seruitus,49
+main_N20_t043,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,49
+main_N20_t043,without_variants,impero oboedio obtempero,49
+main_N20_t043,imperium_group,imperium dominatio seruitium,32
+main_N20_t043,service_freedom,seruitus seruitium libertas,0
+main_N10_knn8,obedience,impero servio seruio oboedio obtempero,50
+main_N10_knn8,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N10_knn8,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,48
+main_N10_knn8,without_variants,impero oboedio obtempero,50
+main_N10_knn8,imperium_group,imperium dominatio seruitium,36
+main_N10_knn8,service_freedom,seruitus seruitium libertas,13
+main_N15_knn8,obedience,impero servio seruio oboedio obtempero,50
+main_N15_knn8,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N15_knn8,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,48
+main_N15_knn8,without_variants,impero oboedio obtempero,50
+main_N15_knn8,imperium_group,imperium dominatio seruitium,49
+main_N15_knn8,service_freedom,seruitus seruitium libertas,0
+main_N20_knn8,obedience,impero servio seruio oboedio obtempero,42
+main_N20_knn8,with_seruitus,impero servio seruio oboedio obtempero seruitus,42
+main_N20_knn8,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,42
+main_N20_knn8,without_variants,impero oboedio obtempero,42
+main_N20_knn8,imperium_group,imperium dominatio seruitium,2
+main_N20_knn8,service_freedom,seruitus seruitium libertas,2
+main_N15_knn9,obedience,impero servio seruio oboedio obtempero,50
+main_N15_knn9,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N15_knn9,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,47
+main_N15_knn9,without_variants,impero oboedio obtempero,50
+main_N15_knn9,imperium_group,imperium dominatio seruitium,47
+main_N15_knn9,service_freedom,seruitus seruitium libertas,1
+main_N15_knn11,obedience,impero servio seruio oboedio obtempero,50
+main_N15_knn11,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N15_knn11,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,49
+main_N15_knn11,without_variants,impero oboedio obtempero,50
+main_N15_knn11,imperium_group,imperium dominatio seruitium,49
+main_N15_knn11,service_freedom,seruitus seruitium libertas,0
+main_N10_knn4,obedience,impero servio seruio oboedio obtempero,22
+main_N10_knn4,with_seruitus,impero servio seruio oboedio obtempero seruitus,22
+main_N10_knn4,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,22
+main_N10_knn4,without_variants,impero oboedio obtempero,23
+main_N10_knn4,imperium_group,imperium dominatio seruitium,48
+main_N10_knn4,service_freedom,seruitus seruitium libertas,1
+main_N10_knn6,obedience,impero servio seruio oboedio obtempero,50
+main_N10_knn6,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N10_knn6,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,48
+main_N10_knn6,without_variants,impero oboedio obtempero,50
+main_N10_knn6,imperium_group,imperium dominatio seruitium,48
+main_N10_knn6,service_freedom,seruitus seruitium libertas,2
+main_N10_knn5_trim_obtemperaris,obedience,impero servio seruio oboedio obtempero,48
+main_N10_knn5_trim_obtemperaris,with_seruitus,impero servio seruio oboedio obtempero seruitus,48
+main_N10_knn5_trim_obtemperaris,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,47
+main_N10_knn5_trim_obtemperaris,without_variants,impero oboedio obtempero,50
+main_N10_knn5_trim_obtemperaris,imperium_group,imperium dominatio seruitium,48
+main_N10_knn5_trim_obtemperaris,service_freedom,seruitus seruitium libertas,0
+main_N10_knn5_exclude_obtemperaris,obedience,impero servio seruio oboedio obtempero,50
+main_N10_knn5_exclude_obtemperaris,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N10_knn5_exclude_obtemperaris,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,49
+main_N10_knn5_exclude_obtemperaris,without_variants,impero oboedio obtempero,50
+main_N10_knn5_exclude_obtemperaris,imperium_group,imperium dominatio seruitium,48
+main_N10_knn5_exclude_obtemperaris,service_freedom,seruitus seruitium libertas,0
+main_N15_t043_trim_innato,obedience,impero servio seruio oboedio obtempero,50
+main_N15_t043_trim_innato,with_seruitus,impero servio seruio oboedio obtempero seruitus,50
+main_N15_t043_trim_innato,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,50
+main_N15_t043_trim_innato,without_variants,impero oboedio obtempero,50
+main_N15_t043_trim_innato,imperium_group,imperium dominatio seruitium,45
+main_N15_t043_trim_innato,service_freedom,seruitus seruitium libertas,0
+main_N15_t043_rare_except_innato,obedience,impero servio seruio oboedio obtempero,50
+main_N15_t043_rare_except_innato,with_seruitus,impero servio seruio oboedio obtempero seruitus,49
+main_N15_t043_rare_except_innato,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,45
+main_N15_t043_rare_except_innato,without_variants,impero oboedio obtempero,50
+main_N15_t043_rare_except_innato,imperium_group,imperium dominatio seruitium,49
+main_N15_t043_rare_except_innato,service_freedom,seruitus seruitium libertas,0
+main_N15_t045,obedience,impero servio seruio oboedio obtempero,49
+main_N15_t045,with_seruitus,impero servio seruio oboedio obtempero seruitus,49
+main_N15_t045,with_subdo,impero servio seruio oboedio obtempero seruitus subdo,49
+main_N15_t045,without_variants,impero oboedio obtempero,49
+main_N15_t045,imperium_group,imperium dominatio seruitium,45
+main_N15_t045,service_freedom,seruitus seruitium libertas,0

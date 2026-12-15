@@ -1,0 +1,961 @@
+﻿id,book,section,locus,ordinal,form,form_no,lemma,note,url
+C001,1,praef,"I, praef",1,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C002,1,praef,"I, praef",2,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C003,1,praef,"I, praef",3,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C004,1,2,"I, 2",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C005,1,4,"I, 4",1,dominantibus,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C006,1,6,"I, 6",1,dominarentur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C007,1,14,"I, 14",1,dominatione,1,dominatio,"Христиане, попавшие в плен к варварам, остаются под властью людей. Бог их не оставляет.",https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C008,1,17,"I, 17",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C009,1,18.1,"I, 18, 1",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C010,1,21,"I, 21",1,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C011,1,21,"I, 21",2,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C012,1,23,"I, 23",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C013,1,23,"I, 23",2,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C014,1,24,"I, 24",1,dominationemque,1,dominatio,"В ряду примеров терпения показаны библейские праведники, предпочитающие плен самоубийству.",https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C015,1,24,"I, 24",2,imperioque,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C016,1,24,"I, 24",3,dominatione,1,dominatio,Регул сохраняет терпение под властью карфагенян и верность Риму.,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C017,1,24,"I, 24",4,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C018,1,25,"I, 25",1,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C019,1,26,"I, 26",1,potestati,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C020,1,26,"I, 26",2,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C021,1,27,"I, 27",1,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C022,1,30,"I, 30",1,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C023,1,30,"I, 30",2,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C024,1,31,"I, 31",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C025,1,36,"I, 36",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C026,1,36,"I, 36",2,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C027,1,36,"I, 36",3,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C028,1,36,"I, 36",4,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_01_libro.htm
+C029,2,8,"II, 8",1,regnant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C030,2,16,"II, 16",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C031,2,17,"II, 17",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C032,2,18.1,"II, 18, 1",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C033,2,18.1,"II, 18, 1",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C034,2,18.1,"II, 18, 1",3,imperio,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C035,2,19,"II, 19",1,regnatura,1,regno,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C036,2,20,"II, 20",1,regnent,1,regno,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C037,2,20,"II, 20",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C038,2,22.2,"II, 22, 2",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C039,2,22.2,"II, 22, 2",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C040,2,23.1,"II, 23, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C041,2,24.1,"II, 24, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C042,2,28,"II, 28",1,potestatum,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C043,2,29.1,"II, 29, 1",1,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C044,2,29.1,"II, 29, 1",2,regnabis,1,regno,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C045,2,29.1,"II, 29, 1",3,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C046,2,29.2,"II, 29, 2",1,potestatum,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C047,2,29.2,"II, 29, 2",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_02_libro.htm
+C048,3,1,"III, 1",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C049,3,3,"III, 3",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C050,3,6,"III, 6",1,regnantis,1,regno,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C051,3,6,"III, 6",2,imperioque,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C052,3,9,"III, 9",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C053,3,9,"III, 9",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C054,3,9,"III, 9",3,regnante,1,regno,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C055,3,10,"III, 10",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C056,3,10,"III, 10",2,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C057,3,10,"III, 10",3,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C058,3,10,"III, 10",4,imperium,3,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C059,3,10,"III, 10",5,regnante,1,regno,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C060,3,10,"III, 10",6,regnaret,1,regno,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C061,3,10,"III, 10",7,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C062,3,10,"III, 10",8,potestate,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C063,3,10,"III, 10",9,potestate,3,potestas,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C064,3,11,"III, 11",1,regnumque,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C065,3,11,"III, 11",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C066,3,13,"III, 13",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C067,3,13,"III, 13",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C068,3,14.2,"III, 14, 2",1,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C069,3,14.2,"III, 14, 2",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C070,3,14.2,"III, 14, 2",3,dominandi,2,dominor,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C071,3,14.3,"III, 14, 3",1,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C072,3,14.3,"III, 14, 3",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C073,3,14.3,"III, 14, 3",3,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C074,3,14.3,"III, 14, 3",4,regnaverat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C075,3,14.3,"III, 14, 3",5,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C076,3,14.3,"III, 14, 3",6,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C077,3,15.2,"III, 15, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C078,3,15.2,"III, 15, 2",2,regnantem,1,regno,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C079,3,15.2,"III, 15, 2",3,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C080,3,15.2,"III, 15, 2",4,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C081,3,15.2,"III, 15, 2",5,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C082,3,15.2,"III, 15, 2",6,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C083,3,15.2,"III, 15, 2",7,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C084,3,15.2,"III, 15, 2",8,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C085,3,16,"III, 16",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C086,3,16,"III, 16",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C087,3,16,"III, 16",3,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C088,3,16,"III, 16",4,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C089,3,17.1,"III, 17, 1",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C090,3,17.1,"III, 17, 1",2,imperio,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C091,3,17.1,"III, 17, 1",3,dominationes,1,dominatio,Под почётными именами сената и народа люди стремятся к господству. Показательно множественное число.,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C092,3,17.2,"III, 17, 2",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C093,3,18.1,"III, 18, 1",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C094,3,18.1,"III, 18, 1",2,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C095,3,19,"III, 19",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C096,3,21,"III, 21",1,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C097,3,24,"III, 24",1,potestatum,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C098,3,26,"III, 26",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C099,3,30,"III, 30",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C100,3,30,"III, 30",2,dominatione,1,dominatio,Цицерон надеялся на восстановление свободы республики с устранением господства Антония. Августин судит об этой надежде задним числом.,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C101,3,30,"III, 30",3,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C102,3,31,"III, 31",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_03_libro.htm
+C103,4,2,"IV, 2",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C104,4,2,"IV, 2",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C105,4,2,"IV, 2",3,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C106,4,2,"IV, 2",4,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C107,4,2,"IV, 2",5,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C108,4,2,"IV, 2",6,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C109,4,3,"IV, 3",1,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C110,4,3,"IV, 3",2,imperii,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C111,4,3,"IV, 3",3,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C112,4,3,"IV, 3",4,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C113,4,3,"IV, 3",5,regnis,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C114,4,3,"IV, 3",6,regnent,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C115,4,3,"IV, 3",7,regnant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C116,4,3,"IV, 3",8,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C117,4,3,"IV, 3",9,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C118,4,3,"IV, 3",10,regnantibus,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C119,4,3,"IV, 3",11,regnet,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C120,4,4,"IV, 4",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C121,4,4,"IV, 4",2,regna,2,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C122,4,4,"IV, 4",3,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C123,4,4,"IV, 4",4,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C124,4,5,"IV, 5",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C125,4,5,"IV, 5",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C126,4,5,"IV, 5",3,regnandum,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C127,4,5,"IV, 5",4,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C128,4,5,"IV, 5",5,imperium,3,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C129,4,5,"IV, 5",6,regnantesque,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C130,4,6,"IV, 6",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C131,4,6,"IV, 6",2,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C132,4,6,"IV, 6",3,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C133,4,6,"IV, 6",4,imperii,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C134,4,6,"IV, 6",5,dominationis,1,dominatio,Нин укрепляет завоёванную власть длительным обладанием и распространяет покорение на соседей.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C135,4,6,"IV, 6",6,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C136,4,6,"IV, 6",7,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C137,4,6,"IV, 6",8,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C138,4,6,"IV, 6",9,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C139,4,7,"IV, 7",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C140,4,7,"IV, 7",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C141,4,7,"IV, 7",3,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C142,4,7,"IV, 7",4,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C143,4,7,"IV, 7",5,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C144,4,7,"IV, 7",6,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C145,4,7,"IV, 7",7,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C146,4,7,"IV, 7",8,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C147,4,7,"IV, 7",9,regnum,5,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C148,4,7,"IV, 7",10,regnum,6,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C149,4,7,"IV, 7",11,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C150,4,8,"IV, 8",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C151,4,8,"IV, 8",2,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C152,4,8,"IV, 8",3,imperium,3,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C153,4,13,"IV, 13",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C154,4,13,"IV, 13",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C155,4,14,"IV, 14",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C156,4,14,"IV, 14",2,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C157,4,14,"IV, 14",3,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C158,4,15,"IV, 15",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C159,4,15,"IV, 15",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C160,4,15,"IV, 15",3,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C161,4,15,"IV, 15",4,regna,2,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C162,4,15,"IV, 15",5,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C163,4,15,"IV, 15",6,dominarentur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C164,4,15,"IV, 15",7,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C165,4,15,"IV, 15",8,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C166,4,15,"IV, 15",9,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C167,4,15,"IV, 15",10,imperium,3,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C168,4,15,"IV, 15",11,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C169,4,15,"IV, 15",12,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C170,4,15,"IV, 15",13,dominantium,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C171,4,21,"IV, 21",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C172,4,22,"IV, 22",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C173,4,23.2,"IV, 23, 2",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C174,4,23.2,"IV, 23, 2",2,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C175,4,23.3,"IV, 23, 3",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C176,4,23.3,"IV, 23, 3",2,regnaret,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C177,4,23.3,"IV, 23, 3",3,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C178,4,23.4,"IV, 23, 4",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C179,4,26,"IV, 26",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C180,4,26,"IV, 26",2,dominatione,1,dominatio,"Освобождение от власти демонов приписано благодати. В этой же главе imperium относится и к распоряжению, и к державе.",https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C181,4,26,"IV, 26",3,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C182,4,28,"IV, 28",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C183,4,28,"IV, 28",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C184,4,28,"IV, 28",3,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C185,4,29,"IV, 29",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C186,4,29,"IV, 29",2,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C187,4,29,"IV, 29",3,imperii,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C188,4,29,"IV, 29",4,imperii,3,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C189,4,29,"IV, 29",5,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C190,4,29,"IV, 29",6,imperii,4,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C191,4,29,"IV, 29",7,imperio,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C192,4,31.1,"IV, 31, 1",1,dominatione,1,dominatio,Заблуждающиеся и вводящие их в заблуждение подчинены одним и тем же демонам. В следующем параграфе это отношение передано словом potestas.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C193,4,31.2,"IV, 31, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C194,4,33,"IV, 33",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C195,4,33,"IV, 33",2,regnantes,1,regno,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C196,4,33,"IV, 33",3,regna,2,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C197,4,34,"IV, 34",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C198,4,34,"IV, 34",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_04_libro.htm
+C199,5,praef,"V, praef",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C200,5,1,"V, 1",1,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C201,5,1,"V, 1",2,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C202,5,1,"V, 1",3,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C203,5,1,"V, 1",4,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C204,5,1,"V, 1",5,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C205,5,1,"V, 1",6,potestate,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C206,5,7,"V, 7",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C207,5,7,"V, 7",2,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C208,5,8,"V, 8",1,potestati,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C209,5,8,"V, 8",2,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C210,5,8,"V, 8",3,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C211,5,9.1,"V, 9, 1",1,regnat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C212,5,9.1,"V, 9, 1",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C213,5,9.2,"V, 9, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C214,5,9.3,"V, 9, 3",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C215,5,9.4,"V, 9, 4",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C216,5,9.4,"V, 9, 4",2,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C217,5,9.4,"V, 9, 4",3,potestatum,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C218,5,9.4,"V, 9, 4",4,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C219,5,9.4,"V, 9, 4",5,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C220,5,10.1,"V, 10, 1",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C221,5,10.1,"V, 10, 1",2,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C222,5,10.1,"V, 10, 1",3,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C223,5,10.1,"V, 10, 1",4,potestas,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C224,5,10.1,"V, 10, 1",5,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C225,5,11,"V, 11",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C226,5,11,"V, 11",2,dominationes,1,dominatio,Господство и подчинение у людей входят в порядок провидения. Не следует приписывать Богу роль человеческого господина в этом обороте.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C227,5,12.1,"V, 12, 1",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C228,5,12.1,"V, 12, 1",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C229,5,12.1,"V, 12, 1",3,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C230,5,12.1,"V, 12, 1",4,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C231,5,12.1,"V, 12, 1",5,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C232,5,12.1,"V, 12, 1",6,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C233,5,12.1,"V, 12, 1",7,dominationem,1,dominatio,Неприятие римлянами царского господства объясняет замену единоличного правителя двумя ежегодными магистратами.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C234,5,12.1,"V, 12, 1",8,imperia,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C235,5,12.1,"V, 12, 1",9,regnando,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C236,5,12.1,"V, 12, 1",10,dominando,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C237,5,12.1,"V, 12, 1",11,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C238,5,12.1,"V, 12, 1",12,dominantis,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C239,5,12.2,"V, 12, 2",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C240,5,12.2,"V, 12, 2",2,dominationis,1,dominatio,Стремление к господству названо вслед за любовью к свободе. Речь идёт о последовательности мотивов.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C241,5,12.2,"V, 12, 2",3,dominatio,1,dominatio,"Приобретённой свободы оказывается мало. Субъект стремления — римляне, господство стало ещё одной целью.",https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C242,5,12.2,"V, 12, 2",4,dominabitur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C243,5,12.2,"V, 12, 2",5,dominationem,1,dominatio,"Августин разъясняет, зачем привёл Вергилия. После свободы римляне высоко ценили господство.",https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C244,5,12.2,"V, 12, 2",6,regnandi,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C245,5,12.2,"V, 12, 2",7,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C246,5,12.3,"V, 12, 3",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C247,5,12.3,"V, 12, 3",2,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C248,5,12.3,"V, 12, 3",3,imperium,3,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C249,5,12.4,"V, 12, 4",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C250,5,12.5,"V, 12, 5",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C251,5,12.6,"V, 12, 6",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C252,5,12.6,"V, 12, 6",2,imperio,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C253,5,12.6,"V, 12, 6",3,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C254,5,12.6,"V, 12, 6",4,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C255,5,13,"V, 13",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C256,5,13,"V, 13",2,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C257,5,13,"V, 13",3,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C258,5,13,"V, 13",4,regnes,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C259,5,14,"V, 14",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C260,5,15,"V, 15",1,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C261,5,15,"V, 15",2,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C262,5,15,"V, 15",3,imperii,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C263,5,16,"V, 16",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C264,5,17.1,"V, 17, 1",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C265,5,17.1,"V, 17, 1",2,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C266,5,17.2,"V, 17, 2",1,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C267,5,18.2,"V, 18, 2",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C268,5,18.2,"V, 18, 2",2,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C269,5,18.2,"V, 18, 2",3,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C270,5,18.2,"V, 18, 2",4,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C271,5,18.3,"V, 18, 3",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C272,5,18.3,"V, 18, 3",2,imperium,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C273,5,19,"V, 19",1,dominationis,1,dominatio,В начале главы разведены желание человеческой славы и желание господства.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C274,5,19,"V, 19",2,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C275,5,19,"V, 19",3,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C276,5,19,"V, 19",4,dominationem,1,dominatio,К славе и власти можно стремиться путём одобряемых нравственных качеств. Imperium и dominatio соединены посредством vel.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C277,5,19,"V, 19",5,dominari,2,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C278,5,19,"V, 19",6,dominationis,2,dominatio,Презрение к славе может сочетаться с жаждой господства. Так вводится пример Нерона.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C279,5,19,"V, 19",7,dominationis,3,dominatio,"Даже утратив заботу о репутации, люди сохраняют страсть к господству.",https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C280,5,19,"V, 19",8,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C281,5,19,"V, 19",9,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C282,5,19,"V, 19",10,regnant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C283,5,19,"V, 19",11,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C284,5,19,"V, 19",12,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C285,5,19,"V, 19",13,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C286,5,20,"V, 20",1,regnet,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C287,5,21,"V, 21",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C288,5,21,"V, 21",2,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C289,5,21,"V, 21",3,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C290,5,21,"V, 21",4,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C291,5,21,"V, 21",5,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C292,5,21,"V, 21",6,regnorum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C293,5,21,"V, 21",7,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C294,5,21,"V, 21",8,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C295,5,21,"V, 21",9,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C296,5,21,"V, 21",10,regnasse,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C297,5,21,"V, 21",11,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C298,5,21,"V, 21",12,imperii,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C299,5,22,"V, 22",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C300,5,24,"V, 24",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C301,5,24,"V, 24",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C302,5,24,"V, 24",3,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C303,5,25,"V, 25",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C304,5,25,"V, 25",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C305,5,25,"V, 25",3,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C306,5,25,"V, 25",4,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C307,5,26.1,"V, 26, 1",1,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C308,5,26.1,"V, 26, 1",2,regnandi,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C309,5,26.1,"V, 26, 1",3,imperii,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C310,5,26.1,"V, 26, 1",4,imperii,3,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C311,5,26.1,"V, 26, 1",5,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C312,5,26.1,"V, 26, 1",6,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C313,5,26.1,"V, 26, 1",7,imperii,4,imperium,,https://www.augustinus.it/latino/cdd/cdd_05_libro.htm
+C314,6,praef,"VI, praef",1,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C315,6,1.2,"VI, 1, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C316,6,1.2,"VI, 1, 2",2,potestate,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C317,6,1.3,"VI, 1, 3",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C318,6,1.3,"VI, 1, 3",2,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C319,6,1.3,"VI, 1, 3",3,regnis,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C320,6,1.3,"VI, 1, 3",4,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C321,6,1.3,"VI, 1, 3",5,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C322,6,1.3,"VI, 1, 3",6,regna,2,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C323,6,1.4,"VI, 1, 4",1,potestati,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C324,6,1.4,"VI, 1, 4",2,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C325,6,8.2,"VI, 8, 2",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C326,6,9.4,"VI, 9, 4",1,imperiis,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_06_libro.htm
+C327,7,3.1,"VII, 3, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C328,7,3.1,"VII, 3, 1",2,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C329,7,3.2,"VII, 3, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C330,7,3.2,"VII, 3, 2",2,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C331,7,3.2,"VII, 3, 2",3,dominatur,2,dominor,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C332,7,3.2,"VII, 3, 2",4,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C333,7,4,"VII, 4",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C334,7,7,"VII, 7",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C335,7,7,"VII, 7",2,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C336,7,9.1,"VII, 9, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C337,7,9.2,"VII, 9, 2",1,regnet,1,regno,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C338,7,10,"VII, 10",1,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C339,7,10,"VII, 10",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C340,7,10,"VII, 10",3,potestates,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C341,7,11,"VII, 11",1,potestatesque,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C342,7,11,"VII, 11",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C343,7,11,"VII, 11",3,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C344,7,13,"VII, 13",1,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C345,7,14,"VII, 14",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C346,7,14,"VII, 14",2,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C347,7,14,"VII, 14",3,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C348,7,15,"VII, 15",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C349,7,17,"VII, 17",1,regnanti,1,regno,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C350,7,18,"VII, 18",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C351,7,18,"VII, 18",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C352,7,19,"VII, 19",1,regnante,1,regno,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C353,7,19,"VII, 19",2,regnante,2,regno,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C354,7,19,"VII, 19",3,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C355,7,27.1,"VII, 27, 1",1,regnis,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C356,7,30,"VII, 30",1,dominationem,1,dominatio,"Бог распространяет господство и власть даже на преисподнюю. Dominatio и potestas соединены союзом.",https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C357,7,30,"VII, 30",2,potestatemque,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_07_libro.htm
+C358,8,11,"VIII, 11",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C359,8,13,"VIII, 13",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C360,8,19,"VIII, 19",1,potestatum,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C361,8,22,"VIII, 22",1,dominantur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C362,8,23.1,"VIII, 23, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C363,8,23.1,"VIII, 23, 1",2,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C364,8,23.2,"VIII, 23, 2",1,dominantur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C365,8,24.2,"VIII, 24, 2",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C366,8,24.3,"VIII, 24, 3",1,dominatio,1,dominatio,Почитатели идолов подчинены демонам. Описано прекращение этого господства.,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C367,8,24.3,"VIII, 24, 3",2,dominationes,1,dominatio,Господства названы среди святых разумных небесных созданий. В том же параграфе власть демонов обозначена единственным числом того же слова.,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C368,8,24.3,"VIII, 24, 3",3,principatus,1,principatus,"Форма множественного числа в ряду Престолов, Господств, Начал и Властей. Обсуждается несовместимость святых ангелов и демонов.",https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C369,8,24.3,"VIII, 24, 3",4,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_08_libro.htm
+C370,9,4.1,"IX, 4, 1",1,dominatio,1,dominatio,Разум должен удерживать страсти в должной мере. Господство приписано самому уму.,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C371,9,4.2,"IX, 4, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C372,9,4.2,"IX, 4, 2",2,potestate,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C373,9,4.3,"IX, 4, 3",1,dominatione,1,dominatio,"Ум мудреца ограждён от господства страстей. По сравнению с IX, 4, 1 направление отношения меняется.",https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C374,9,4.3,"IX, 4, 3",2,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C375,9,4.3,"IX, 4, 3",3,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C376,9,6,"IX, 6",1,dominante,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C377,9,6,"IX, 6",2,dominaretur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C378,9,8,"IX, 8",1,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C379,9,9,"IX, 9",1,dominante,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C380,9,9,"IX, 9",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C381,9,15.1,"IX, 15, 1",1,dominatione,1,dominatio,Христос избавляет от нечистого господства демонов. Обсуждается посредничество между Богом и человеком.,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C382,9,16.1,"IX, 16, 1",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C383,9,21,"IX, 21",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C384,9,21,"IX, 21",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_09_libro.htm
+C385,10,1.1,"X, 1, 1",1,dominationibus,1,dominatio,"Господства входят в перечень небесных чинов в рассуждении о том, от кого следует ожидать блаженства.",https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C386,10,1.1,"X, 1, 1",2,principatibus,1,principatus,"Адаптация перечня из Кол. 1, 16. Порядок названий сохранён, падеж зависит от синтаксиса авторского предложения.",https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C387,10,1.1,"X, 1, 1",3,potestatibus,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C388,10,3.2,"X, 3, 2",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C389,10,5,"X, 5",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C390,10,8,"X, 8",1,dominatione,1,dominatio,"Египетский царь угнетает народ. Речь о власти человека, хотя ближайший сюжет касается чудес.",https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C391,10,8,"X, 8",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C392,10,9.2,"X, 9, 2",1,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C393,10,11.2,"X, 11, 2",1,potestatibus,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C394,10,11.2,"X, 11, 2",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C395,10,11.2,"X, 11, 2",3,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C396,10,11.2,"X, 11, 2",4,potestates,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C397,10,14,"X, 14",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C398,10,16.2,"X, 16, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C399,10,21,"X, 21",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C400,10,21,"X, 21",2,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C401,10,21,"X, 21",3,potestates,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C402,10,22,"X, 22",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C403,10,24,"X, 24",1,potestatibus,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C404,10,25,"X, 25",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C405,10,26,"X, 26",1,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C406,10,26,"X, 26",2,potestati,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C407,10,32.1,"X, 32, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C408,10,32.3,"X, 32, 3",1,regnumque,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_10_libro.htm
+C409,11,1,"XI, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_11_libro.htm
+C410,11,13,"XI, 13",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_11_libro.htm
+C411,11,13,"XI, 13",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_11_libro.htm
+C412,11,16,"XI, 16",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_11_libro.htm
+C413,11,33,"XI, 33",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_11_libro.htm
+C414,12,1.2,"XII, 1, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C415,12,3,"XII, 3",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C416,12,3,"XII, 3",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C417,12,8,"XII, 8",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C418,12,8,"XII, 8",2,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C419,12,8,"XII, 8",3,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C420,12,10.2,"XII, 10, 2",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C421,12,10.2,"XII, 10, 2",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C422,12,10.2,"XII, 10, 2",3,principatu,1,principatus,Правление Бела служит точкой отсчёта в расчёте продолжительности Ассирийского царства по свидетельству о письме Александра.,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C423,12,10.2,"XII, 10, 2",4,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C424,12,10.2,"XII, 10, 2",5,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C425,12,13.2,"XII, 13, 2",1,dominabitur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C426,12,19,"XII, 19",1,dominantia,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C427,12,25,"XII, 25",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_12_libro.htm
+C428,13,2,"XIII, 2",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_13_libro.htm
+C429,13,7,"XIII, 7",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_13_libro.htm
+C430,13,17.1,"XIII, 17, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_13_libro.htm
+C431,13,18,"XIII, 18",1,potestatique,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_13_libro.htm
+C432,13,22,"XIII, 22",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_13_libro.htm
+C433,13,23.2,"XIII, 23, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_13_libro.htm
+C434,14,1,"XIV, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C435,14,1,"XIV, 1",2,dominatum,1,dominor,Dominatum est — перфект глагола dominor. Подлежащее — царство смерти.,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C436,14,2.2,"XIV, 2, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C437,14,3.2,"XIV, 3, 2",1,principatum,1,principatus,"Гордость и зависть занимают первое место в дьяволе. Подлежащее — пороки. Это характеристика их преобладания, не название чина.",https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C438,14,3.2,"XIV, 3, 2",2,regnat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C439,14,7.2,"XIV, 7, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C440,14,9.4,"XIV, 9, 4",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C441,14,13.1,"XIV, 13, 1",1,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C442,14,15.1,"XIV, 15, 1",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C443,14,15.1,"XIV, 15, 1",2,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C444,14,15.1,"XIV, 15, 1",3,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C445,14,15.2,"XIV, 15, 2",1,dominantis,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C446,14,15.2,"XIV, 15, 2",2,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C447,14,19,"XIV, 19",1,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C448,14,20,"XIV, 20",1,potestati,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C449,14,21,"XIV, 21",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C450,14,21,"XIV, 21",2,dominamini,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C451,14,21,"XIV, 21",3,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C452,14,22,"XIV, 22",1,dominamini,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C453,14,23.2,"XIV, 23, 2",1,imperiorum,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C454,14,23.2,"XIV, 23, 2",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C455,14,23.3,"XIV, 23, 3",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C456,14,25,"XIV, 25",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C457,14,26,"XIV, 26",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C458,14,26,"XIV, 26",2,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C459,14,27,"XIV, 27",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C460,14,27,"XIV, 27",2,potestate,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C461,14,27,"XIV, 27",3,potestate,3,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C462,14,27,"XIV, 27",4,potestate,4,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C463,14,27,"XIV, 27",5,potestate,5,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C464,14,27,"XIV, 27",6,potestate,6,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C465,14,27,"XIV, 27",7,potestati,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C466,14,28,"XIV, 28",1,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C467,14,28,"XIV, 28",2,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C468,14,28,"XIV, 28",3,dominante,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_14_libro.htm
+C469,15,1.1,"XV, 1, 1",1,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C470,15,1.2,"XV, 1, 2",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C471,15,1.2,"XV, 1, 2",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C472,15,1.2,"XV, 1, 2",3,regnabunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C473,15,4,"XV, 4",1,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C474,15,5,"XV, 5",1,regnatura,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C475,15,5,"XV, 5",2,dominando,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C476,15,5,"XV, 5",3,dominaretur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C477,15,5,"XV, 5",4,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C478,15,5,"XV, 5",5,dominationem,1,dominatio,Устранение соучредителя города позволило одному сосредоточить в своих руках всю власть.,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C479,15,5,"XV, 5",6,dominarentur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C480,15,5,"XV, 5",7,dominationem,2,dominatio,Авель не притязал на господство в городе брата. Отрицание ограничивает аналогию с Ромулом и Ремом.,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C481,15,6,"XV, 6",1,regnat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C482,15,6,"XV, 6",2,regnabit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C483,15,7.1,"XV, 7, 1",1,dominaberis,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C484,15,7.1,"XV, 7, 1",2,regnet,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C485,15,7.1,"XV, 7, 1",3,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C486,15,7.2,"XV, 7, 2",1,dominaberis,1,dominor,"Августин истолковывает объект господства как грех. Повтор Быт. 4, 7.",https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C487,15,7.2,"XV, 7, 2",2,dominaberis,2,dominor,"Августин истолковывает объект господства как грех. Повтор Быт. 4, 7.",https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C488,15,7.2,"XV, 7, 2",3,dominabitur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C489,15,7.2,"XV, 7, 2",4,dominanti,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C490,15,7.2,"XV, 7, 2",5,dominaberis,3,dominor,"Августин истолковывает объект господства как грех. Повтор Быт. 4, 7.",https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C491,15,7.2,"XV, 7, 2",6,regnet,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C492,15,7.2,"XV, 7, 2",7,dominaberis,4,dominor,"Августин истолковывает объект господства как грех. Повтор Быт. 4, 7.",https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C493,15,7.2,"XV, 7, 2",8,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C494,15,7.2,"XV, 7, 2",9,dominabitur,2,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C495,15,8.1,"XV, 8, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C496,15,20.3,"XV, 20, 3",1,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C497,15,20.3,"XV, 20, 3",2,regnassent,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C498,15,20.3,"XV, 20, 3",3,regnaretur,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C499,15,20.3,"XV, 20, 3",4,regnantibus,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C500,15,20.3,"XV, 20, 3",5,regnandi,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C501,15,20.3,"XV, 20, 3",6,regnandi,2,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C502,15,20.3,"XV, 20, 3",7,regnante,1,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C503,15,20.3,"XV, 20, 3",8,regnandi,3,regno,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C504,15,23.2,"XV, 23, 2",1,dominante,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_15_libro.htm
+C505,16,3.1,"XVI, 3, 1",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C506,16,3.1,"XVI, 3, 1",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C507,16,3.1,"XVI, 3, 1",3,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C508,16,3.1,"XVI, 3, 1",4,regni,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C509,16,3.1,"XVI, 3, 1",5,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C510,16,4,"XVI, 4",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C511,16,4,"XVI, 4",2,principatum,1,principatus,Вавилон как главный город среди других служит местопребыванием царской власти. В этом же предложении дважды употреблено regnum.,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C512,16,4,"XVI, 4",3,regni,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C513,16,4,"XVI, 4",4,dominatio,1,dominatio,Власть повелевающего зависит от понятности его речи. Отказавшегося слушаться Бога самого перестают понимать.,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C514,16,10.1,"XVI, 10, 1",1,regnorum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C515,16,10.1,"XVI, 10, 1",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C516,16,10.1,"XVI, 10, 1",3,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C517,16,10.1,"XVI, 10, 1",4,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C518,16,11.3,"XVI, 11, 3",1,dominationis,1,dominatio,Отдельное упоминание Нимрода объяснено величием власти и физической мощью. Аргумент предположительный.,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C519,16,12,"XVI, 12",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C520,16,17,"XVI, 17",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C521,16,17,"XVI, 17",2,regna,2,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C522,16,17,"XVI, 17",3,regnorum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C523,16,17,"XVI, 17",4,regnabat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C524,16,17,"XVI, 17",5,regnaverat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C525,16,17,"XVI, 17",6,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C526,16,17,"XVI, 17",7,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C527,16,17,"XVI, 17",8,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C528,16,24.2,"XVI, 24, 2",1,regnatura,1,regno,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C529,16,24.2,"XVI, 24, 2",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C530,16,24.2,"XVI, 24, 2",3,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C531,16,25,"XVI, 25",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C532,16,29,"XVI, 29",1,potestatis,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C533,16,34,"XVI, 34",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C534,16,37,"XVI, 37",1,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C535,16,38.3,"XVI, 38, 3",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C536,16,41,"XVI, 41",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C537,16,41,"XVI, 41",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C538,16,41,"XVI, 41",3,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C539,16,41,"XVI, 41",4,potestatem,3,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C540,16,41,"XVI, 41",5,potestatem,4,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C541,16,43.1,"XVI, 43, 1",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C542,16,43.3,"XVI, 43, 3",1,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C543,16,43.3,"XVI, 43, 3",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C544,16,43.3,"XVI, 43, 3",3,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_16_libro.htm
+C545,17,1,"XVII, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C546,17,1,"XVII, 1",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C547,17,1,"XVII, 1",3,regnumque,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C548,17,1,"XVII, 1",4,regnoque,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C549,17,2,"XVII, 2",1,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C550,17,2,"XVII, 2",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C551,17,3.1,"XVII, 3, 1",1,regnumque,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C552,17,4.1,"XVII, 4, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C553,17,4.1,"XVII, 4, 1",2,regnarent,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C554,17,4.1,"XVII, 4, 1",3,regnumque,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C555,17,4.1,"XVII, 4, 1",4,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C556,17,4.2,"XVII, 4, 2",1,regnaret,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C557,17,5.2,"XVII, 5, 2",1,regnante,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C558,17,6.2,"XVII, 6, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C559,17,6.2,"XVII, 6, 2",2,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C560,17,6.2,"XVII, 6, 2",3,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C561,17,6.2,"XVII, 6, 2",4,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C562,17,6.2,"XVII, 6, 2",5,regnaturum,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C563,17,6.2,"XVII, 6, 2",6,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C564,17,6.2,"XVII, 6, 2",7,regni,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C565,17,6.2,"XVII, 6, 2",8,regnum,5,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C566,17,6.2,"XVII, 6, 2",9,regnaturus,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C567,17,7.1,"XVII, 7, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C568,17,7.1,"XVII, 7, 1",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C569,17,7.1,"XVII, 7, 1",3,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C570,17,7.1,"XVII, 7, 1",4,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C571,17,7.1,"XVII, 7, 1",5,regnaturus,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C572,17,7.2,"XVII, 7, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C573,17,7.2,"XVII, 7, 2",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C574,17,7.2,"XVII, 7, 2",3,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C575,17,7.2,"XVII, 7, 2",4,regnaturo,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C576,17,7.2,"XVII, 7, 2",5,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C577,17,7.3,"XVII, 7, 3",1,regnante,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C578,17,7.3,"XVII, 7, 3",2,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C579,17,7.3,"XVII, 7, 3",3,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C580,17,7.4,"XVII, 7, 4",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C581,17,7.4,"XVII, 7, 4",2,regno,2,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C582,17,8.1,"XVII, 8, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C583,17,8.1,"XVII, 8, 1",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C584,17,8.1,"XVII, 8, 1",3,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C585,17,8.2,"XVII, 8, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C586,17,8.2,"XVII, 8, 2",2,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C587,17,8.2,"XVII, 8, 2",3,regnasse,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C588,17,8.2,"XVII, 8, 2",4,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C589,17,8.2,"XVII, 8, 2",5,dominabitur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C590,17,8.2,"XVII, 8, 2",6,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C591,17,8.3,"XVII, 8, 3",1,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C592,17,8.3,"XVII, 8, 3",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C593,17,9,"XVII, 9",1,regnorum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C594,17,9,"XVII, 9",2,regnorum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C595,17,9,"XVII, 9",3,regnorum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C596,17,9,"XVII, 9",4,regnorum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C597,17,10,"XVII, 10",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C598,17,10,"XVII, 10",2,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C599,17,10,"XVII, 10",3,regno,2,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C600,17,10,"XVII, 10",4,regnaturus,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C601,17,10,"XVII, 10",5,regnaverunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C602,17,10,"XVII, 10",6,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C603,17,10,"XVII, 10",7,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C604,17,10,"XVII, 10",8,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C605,17,11,"XVII, 11",1,dominabitur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C606,17,11,"XVII, 11",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C607,17,11,"XVII, 11",3,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C608,17,11,"XVII, 11",4,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C609,17,12,"XVII, 12",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C610,17,12,"XVII, 12",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C611,17,12,"XVII, 12",3,regnorum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C612,17,13,"XVII, 13",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C613,17,13,"XVII, 13",2,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C614,17,13,"XVII, 13",3,regnavit,2,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C615,17,13,"XVII, 13",4,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C616,17,14,"XVII, 14",1,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C617,17,14,"XVII, 14",2,regnaturus,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C618,17,16.1,"XVII, 16, 1",1,regna,1,regno,Цитата из Пс. 44. Повелительное наклонение глагола.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C619,17,16.1,"XVII, 16, 1",2,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C620,17,16.1,"XVII, 16, 1",3,regnat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C621,17,16.2,"XVII, 16, 2",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C622,17,17,"XVII, 17",1,dominare,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C623,17,17,"XVII, 17",2,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C624,17,17,"XVII, 17",3,dominatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C625,17,17,"XVII, 17",4,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C626,17,17,"XVII, 17",5,dominabitur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C627,17,20.1,"XVII, 20, 1",1,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C628,17,20.1,"XVII, 20, 1",2,regnavit,2,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C629,17,20.1,"XVII, 20, 1",3,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C630,17,21,"XVII, 21",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C631,17,21,"XVII, 21",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C632,17,21,"XVII, 21",3,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C633,17,21,"XVII, 21",4,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C634,17,21,"XVII, 21",5,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C635,17,21,"XVII, 21",6,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C636,17,22,"XVII, 22",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C637,17,22,"XVII, 22",2,regno,2,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C638,17,23,"XVII, 23",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C639,17,23,"XVII, 23",2,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_17_libro.htm
+C640,18,2.1,"XVIII, 2, 1",1,dominationi,1,dominatio,Побеждённая общность предпочитает сохранение жизни даже господству или свободе. Отношение предпочтения выражено глагольной конструкцией.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C641,18,2.1,"XVIII, 2, 1",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C642,18,2.1,"XVIII, 2, 1",3,regnis,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C643,18,2.1,"XVIII, 2, 1",4,regnantibus,1,regno,Дательный при subditi. Покорённые подчинены царствующим.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C644,18,2.1,"XVIII, 2, 1",5,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C645,18,2.1,"XVIII, 2, 1",6,regna,2,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C646,18,2.1,"XVIII, 2, 1",7,regna,3,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C647,18,2.2,"XVIII, 2, 2",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C648,18,2.2,"XVIII, 2, 2",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C649,18,2.2,"XVIII, 2, 2",3,regni,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C650,18,2.2,"XVIII, 2, 2",4,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C651,18,2.2,"XVIII, 2, 2",5,dominabatur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C652,18,2.2,"XVIII, 2, 2",6,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C653,18,2.2,"XVIII, 2, 2",7,regno,2,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C654,18,2.3,"XVIII, 2, 3",1,regnabat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C655,18,2.3,"XVIII, 2, 3",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C656,18,2.3,"XVIII, 2, 3",3,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C657,18,2.3,"XVIII, 2, 3",4,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C658,18,3,"XVIII, 3",1,regnantibus,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C659,18,3,"XVIII, 3",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C660,18,3,"XVIII, 3",3,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C661,18,3,"XVIII, 3",4,regnantibus,2,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C662,18,3,"XVIII, 3",5,regnaret,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C663,18,3,"XVIII, 3",6,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C664,18,3,"XVIII, 3",7,regnarent,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C665,18,4,"XVIII, 4",1,regnantibus,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C666,18,6,"XVIII, 6",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C667,18,6,"XVIII, 6",2,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C668,18,6,"XVIII, 6",3,regnante,2,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C669,18,6,"XVIII, 6",4,regnante,3,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C670,18,7,"XVIII, 7",1,regnantibus,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C671,18,7,"XVIII, 7",2,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C672,18,8,"XVIII, 8",1,regnaret,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C673,18,8,"XVIII, 8",2,regnantibus,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C674,18,8,"XVIII, 8",3,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C675,18,8,"XVIII, 8",4,regnante,2,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C676,18,8,"XVIII, 8",5,regnante,3,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C677,18,8,"XVIII, 8",6,regnante,4,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C678,18,9,"XVIII, 9",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C679,18,9,"XVIII, 9",2,potestate,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C680,18,10,"XVIII, 10",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C681,18,10,"XVIII, 10",2,regnabat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C682,18,11,"XVIII, 11",1,regnaret,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C683,18,11,"XVIII, 11",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C684,18,11,"XVIII, 11",3,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C685,18,14,"XVIII, 14",1,principatibus,1,principatus,"Начала и Власти — один из способов объяснить, чем были воспетые поэтами боги. Здесь нет полного перечня Кол. 1, 16. Моральный статус сил не конкретизирован.",https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C686,18,14,"XVIII, 14",2,potestatibus,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C687,18,15,"XVIII, 15",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C688,18,15,"XVIII, 15",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C689,18,15,"XVIII, 15",3,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C690,18,15,"XVIII, 15",4,regnabant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C691,18,15,"XVIII, 15",5,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C692,18,15,"XVIII, 15",6,regnaverit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C693,18,16,"XVIII, 16",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C694,18,16,"XVIII, 16",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C695,18,18.1,"XVIII, 18, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C696,18,18.2,"XVIII, 18, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C697,18,19,"XVIII, 19",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C698,18,19,"XVIII, 19",2,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C699,18,19,"XVIII, 19",3,regnavit,2,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C700,18,19,"XVIII, 19",4,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C701,18,20,"XVIII, 20",1,regnantibus,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C702,18,20,"XVIII, 20",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C703,18,20,"XVIII, 20",3,regnaret,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C704,18,20,"XVIII, 20",4,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C705,18,20,"XVIII, 20",5,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C706,18,20,"XVIII, 20",6,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C707,18,20,"XVIII, 20",7,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C708,18,21,"XVIII, 21",1,regnorum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C709,18,21,"XVIII, 21",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C710,18,21,"XVIII, 21",3,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C711,18,21,"XVIII, 21",4,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C712,18,21,"XVIII, 21",5,regnavit,2,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C713,18,22,"XVIII, 22",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C714,18,22,"XVIII, 22",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C715,18,22,"XVIII, 22",3,regnasse,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C716,18,22,"XVIII, 22",4,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C717,18,24,"XVIII, 24",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C718,18,24,"XVIII, 24",2,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C719,18,24,"XVIII, 24",3,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C720,18,24,"XVIII, 24",4,regnante,2,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C721,18,24,"XVIII, 24",5,regni,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C722,18,25,"XVIII, 25",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C723,18,26,"XVIII, 26",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C724,18,26,"XVIII, 26",2,dominatione,1,dominatio,После изгнания Тарквиния римляне избавляются от власти своих царей. Это хронологическая параллель освобождению иудеев из плена.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C725,18,27,"XVIII, 27",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C726,18,27,"XVIII, 27",2,regnaret,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C727,18,27,"XVIII, 27",3,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C728,18,27,"XVIII, 27",4,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C729,18,27,"XVIII, 27",5,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C730,18,27,"XVIII, 27",6,regni,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C731,18,28,"XVIII, 28",1,principatum,1,principatus,Сыны Иуды и Израиля поставят над собой одно начало. Учитывается последующее христологическое толкование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C732,18,28,"XVIII, 28",2,principatui,1,principatus,"Две стены, иудеи и язычники, опираются на единое начало. Августин связывает пророчество с образом краеугольного камня.",https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C733,18,31.1,"XVIII, 31, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C734,18,31.1,"XVIII, 31, 1",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C735,18,31.1,"XVIII, 31, 1",3,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C736,18,31.1,"XVIII, 31, 1",4,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C737,18,31.1,"XVIII, 31, 1",5,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C738,18,33.1,"XVIII, 33, 1",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C739,18,33.1,"XVIII, 33, 1",2,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C740,18,33.1,"XVIII, 33, 1",3,regnabit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C741,18,33.2,"XVIII, 33, 2",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C742,18,34.1,"XVIII, 34, 1",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C743,18,34.1,"XVIII, 34, 1",2,principatus,1,principatus,"Начальство, честь и царство даны подобному Сыну Человеческому. В том же видении эта власть названа вечной с помощью potestas.",https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C744,18,34.1,"XVIII, 34, 1",3,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C745,18,34.1,"XVIII, 34, 1",4,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C746,18,34.1,"XVIII, 34, 1",5,potestas,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C747,18,34.1,"XVIII, 34, 1",6,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C748,18,34.2,"XVIII, 34, 2",1,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C749,18,35.2,"XVIII, 35, 2",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C750,18,37,"XVIII, 37",1,principatum,1,principatus,Сократу приписано первенство в нравственной или практической философии. Речь не о магистратуре.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C751,18,37,"XVIII, 37",2,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C752,18,37,"XVIII, 37",3,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C753,18,41.2,"XVIII, 41, 2",1,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C754,18,42,"XVIII, 42",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C755,18,43,"XVIII, 43",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C756,18,45.2,"XVIII, 45, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C757,18,45.3,"XVIII, 45, 3",1,principatu,1,principatus,"Царь может именоваться princeps в силу первенства в повелении. Обратный вывод, будто всякий princeps есть царь, автор прямо отвергает.",https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C758,18,45.3,"XVIII, 45, 3",2,regnasse,1,regno,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C759,18,45.3,"XVIII, 45, 3",3,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C760,18,45.3,"XVIII, 45, 3",4,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C761,18,46,"XVIII, 46",1,regnante,1,regno,Обстоятельство времени. Датировка через царствование.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C762,18,46,"XVIII, 46",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C763,18,46,"XVIII, 46",3,dominabantur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C764,18,49,"XVIII, 49",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C765,18,50,"XVIII, 50",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C766,18,51.1,"XVIII, 51, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C767,18,53.1,"XVIII, 53, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C768,18,53.1,"XVIII, 53, 1",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C769,18,53.1,"XVIII, 53, 1",3,potestate,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C770,18,54.1,"XVIII, 54, 1",1,dominabitur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_18_libro.htm
+C771,19,7,"XIX, 7",1,imperii,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C772,19,12.2,"XIX, 12, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C773,19,12.2,"XIX, 12, 2",2,dominationem,1,dominatio,Грамматическим субъектом выступает гордость. Она стремится навязать другим собственное господство взамен Божьего.,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C774,19,13.2,"XIX, 13, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C775,19,14,"XIX, 14",1,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C776,19,15,"XIX, 15",1,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C777,19,15,"XIX, 15",2,dominandi,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C778,19,15,"XIX, 15",3,dominantibus,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C779,19,15,"XIX, 15",4,principatus,1,principatus,Слово humana и контекст рабства определяют применение апостольской формулы к отношениям между людьми.,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C780,19,15,"XIX, 15",5,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C781,19,16,"XIX, 16",1,dominantes,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C782,19,16,"XIX, 16",2,dominantur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C783,19,21.1,"XIX, 21, 1",1,dominanti,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C784,19,21.2,"XIX, 21, 2",1,dominantibus,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C785,19,23.3,"XIX, 23, 3",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C786,19,23.4,"XIX, 23, 4",1,potestati,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C787,19,24,"XIX, 24",1,imperia,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C788,19,25,"XIX, 25",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C789,19,25,"XIX, 25",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C790,19,27,"XIX, 27",1,dominanti,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C791,19,27,"XIX, 27",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C792,19,27,"XIX, 27",3,regnandique,1,regno,,https://www.augustinus.it/latino/cdd/cdd_19_libro.htm
+C793,20,3,"XX, 3",1,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C794,20,4,"XX, 4",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C795,20,5.2,"XX, 5, 2",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C796,20,5.2,"XX, 5, 2",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C797,20,5.2,"XX, 5, 2",3,regno,2,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C798,20,5.5,"XX, 5, 5",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C799,20,6.2,"XX, 6, 2",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C800,20,7.1,"XX, 7, 1",1,regnaverunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C801,20,7.1,"XX, 7, 1",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C802,20,7.1,"XX, 7, 1",3,regnabunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C803,20,7.2,"XX, 7, 2",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C804,20,7.3,"XX, 7, 3",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C805,20,7.3,"XX, 7, 3",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C806,20,9.1,"XX, 9, 1",1,regnant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C807,20,9.1,"XX, 9, 1",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C808,20,9.1,"XX, 9, 1",3,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C809,20,9.1,"XX, 9, 1",4,regnarent,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C810,20,9.1,"XX, 9, 1",5,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C811,20,9.1,"XX, 9, 1",6,regnumve,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C812,20,9.1,"XX, 9, 1",7,regno,2,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C813,20,9.1,"XX, 9, 1",8,regno,3,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C814,20,9.1,"XX, 9, 1",9,regno,4,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C815,20,9.1,"XX, 9, 1",10,regno,5,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C816,20,9.1,"XX, 9, 1",11,regno,6,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C817,20,9.1,"XX, 9, 1",12,regno,7,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C818,20,9.1,"XX, 9, 1",13,regno,8,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C819,20,9.1,"XX, 9, 1",14,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C820,20,9.1,"XX, 9, 1",15,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C821,20,9.1,"XX, 9, 1",16,regnum,5,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C822,20,9.1,"XX, 9, 1",17,regnum,6,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C823,20,9.1,"XX, 9, 1",18,regnumque,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C824,20,9.1,"XX, 9, 1",19,regnant,2,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C825,20,9.1,"XX, 9, 1",20,regnabunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C826,20,9.1,"XX, 9, 1",21,regnant,3,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C827,20,9.1,"XX, 9, 1",22,regnant,4,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C828,20,9.1,"XX, 9, 1",23,regnant,5,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C829,20,9.1,"XX, 9, 1",24,regno,9,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C830,20,9.1,"XX, 9, 1",25,regnum,7,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C831,20,9.1,"XX, 9, 1",26,regnum,8,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C832,20,9.1,"XX, 9, 1",27,regno,10,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C833,20,9.2,"XX, 9, 2",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C834,20,9.2,"XX, 9, 2",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C835,20,9.2,"XX, 9, 2",3,regnabitur,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C836,20,9.2,"XX, 9, 2",4,regnaverunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C837,20,9.2,"XX, 9, 2",5,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C838,20,9.2,"XX, 9, 2",6,regnant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C839,20,9.2,"XX, 9, 2",7,regnat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C840,20,9.2,"XX, 9, 2",8,regnant,2,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C841,20,9.2,"XX, 9, 2",9,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C842,20,9.3,"XX, 9, 3",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C843,20,9.3,"XX, 9, 3",2,regnant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C844,20,9.4,"XX, 9, 4",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C845,20,9.4,"XX, 9, 4",2,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C846,20,10,"XX, 10",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C847,20,10,"XX, 10",2,regnabunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C848,20,13,"XX, 13",1,regnare,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C849,20,13,"XX, 13",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C850,20,13,"XX, 13",3,regnabunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C851,20,13,"XX, 13",4,regnumque,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C852,20,13,"XX, 13",5,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C853,20,13,"XX, 13",6,regnabunt,2,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C854,20,13,"XX, 13",7,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C855,20,13,"XX, 13",8,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C856,20,13,"XX, 13",9,regnaturos,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C857,20,13,"XX, 13",10,regnatura,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C858,20,13,"XX, 13",11,regnaturi,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C859,20,13,"XX, 13",12,regnasse,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C860,20,13,"XX, 13",13,regnabant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C861,20,13,"XX, 13",14,regnum,5,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C862,20,13,"XX, 13",15,regnaverunt,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C863,20,13,"XX, 13",16,regnant,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C864,20,13,"XX, 13",17,regnent,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C865,20,13,"XX, 13",18,regnabunt,3,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C866,20,13,"XX, 13",19,regnum,6,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C867,20,13,"XX, 13",20,regnantium,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C868,20,13,"XX, 13",21,regnabunt,4,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C869,20,13,"XX, 13",22,regnabunt,5,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C870,20,13,"XX, 13",23,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C871,20,13,"XX, 13",24,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C872,20,13,"XX, 13",25,regnum,7,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C873,20,17,"XX, 17",1,regnat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C874,20,19.3,"XX, 19, 3",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C875,20,19.3,"XX, 19, 3",2,imperio,2,imperium,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C876,20,19.3,"XX, 19, 3",3,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C877,20,19.3,"XX, 19, 3",4,imperio,3,imperium,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C878,20,19.4,"XX, 19, 4",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C879,20,19.4,"XX, 19, 4",2,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C880,20,23.1,"XX, 23, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C881,20,23.1,"XX, 23, 1",2,regna,1,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C882,20,23.1,"XX, 23, 1",3,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C883,20,23.1,"XX, 23, 1",4,regna,2,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C884,20,23.1,"XX, 23, 1",5,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C885,20,23.1,"XX, 23, 1",6,regnum,4,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C886,20,23.1,"XX, 23, 1",7,regnum,5,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C887,20,23.1,"XX, 23, 1",8,regnum,6,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C888,20,23.1,"XX, 23, 1",9,regnis,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C889,20,23.1,"XX, 23, 1",10,principatum,1,principatus,Суд отнимает власть у преследователя святых. Следом власть и царство передаются святым Всевышнего.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C890,20,23.1,"XX, 23, 1",11,regnum,7,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C891,20,23.1,"XX, 23, 1",12,potestas,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C892,20,23.1,"XX, 23, 1",13,regnum,8,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C893,20,23.1,"XX, 23, 1",14,regnum,9,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C894,20,23.1,"XX, 23, 1",15,principatus,1,principatus,Множественное число подтверждается сказуемыми во множественном числе. Все власти будут служить и повиноваться. Уточнение «ангельские» в тексте отсутствует.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C895,20,23.1,"XX, 23, 1",16,regna,3,regnum,Множественное число существительного.,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C896,20,23.1,"XX, 23, 1",17,regnum,10,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C897,20,23.1,"XX, 23, 1",18,regnum,11,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C898,20,24.2,"XX, 24, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_20_libro.htm
+C899,21,1,"XXI, 1",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C900,21,1,"XXI, 1",2,regno,2,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C901,21,6.2,"XXI, 6, 2",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C902,21,6.2,"XXI, 6, 2",2,potestati,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C903,21,7.1,"XXI, 7, 1",1,potestates,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C904,21,8.2,"XXI, 8, 2",1,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C905,21,8.2,"XXI, 8, 2",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C906,21,8.2,"XXI, 8, 2",3,regnante,1,regno,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C907,21,9.1,"XXI, 9, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C908,21,9.2,"XXI, 9, 2",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C909,21,15,"XXI, 15",1,dominantur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C910,21,15,"XXI, 15",2,dominationem,1,dominatio,"Лучше терпеть трудности борьбы, чем, прекратив сопротивление, отдать порокам власть над собой.",https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C911,21,16,"XXI, 16",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C912,21,16,"XXI, 16",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C913,21,16,"XXI, 16",3,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C914,21,16,"XXI, 16",4,regnat,1,regno,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C915,21,16,"XXI, 16",5,dominari,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C916,21,23,"XXI, 23",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C917,21,24.2,"XXI, 24, 2",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C918,21,25.1,"XXI, 25, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C919,21,25.1,"XXI, 25, 1",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C920,21,25.1,"XXI, 25, 1",3,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C921,21,25.1,"XXI, 25, 1",4,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C922,21,25.1,"XXI, 25, 1",5,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C923,21,25.3,"XXI, 25, 3",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C924,21,25.4,"XXI, 25, 4",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C925,21,25.4,"XXI, 25, 4",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C926,21,26.3,"XXI, 26, 3",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C927,21,26.3,"XXI, 26, 3",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C928,21,26.4,"XXI, 26, 4",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C929,21,27.1,"XXI, 27, 1",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C930,21,27.3,"XXI, 27, 3",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C931,21,27.3,"XXI, 27, 3",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C932,21,27.5,"XXI, 27, 5",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C933,21,27.5,"XXI, 27, 5",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_21_libro.htm
+C934,22,1.1,"XXII, 1, 1",1,regni,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C935,22,1.2,"XXII, 1, 2",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C936,22,1.2,"XXII, 1, 2",2,potestatem,2,potestas,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C937,22,3,"XXII, 3",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C938,22,3,"XXII, 3",2,regnum,2,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C939,22,3,"XXII, 3",3,regnum,3,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C940,22,6.1,"XXII, 6, 1",1,imperium,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C941,22,6.1,"XXII, 6, 1",2,dominaretur,1,dominor,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C942,22,6.1,"XXII, 6, 1",3,regnavit,1,regno,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C943,22,12.1,"XXII, 12, 1",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C944,22,19.2,"XXII, 19, 2",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C945,22,19.2,"XXII, 19, 2",2,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C946,22,19.3,"XXII, 19, 3",1,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C947,22,20.1,"XXII, 20, 1",1,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C948,22,20.3,"XXII, 20, 3",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C949,22,23,"XXII, 23",1,regnet,1,regno,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C950,22,23,"XXII, 23",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C951,22,24.1,"XXII, 24, 1",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C952,22,24.1,"XXII, 24, 1",2,imperio,1,imperium,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C953,22,24.3,"XXII, 24, 3",1,regnique,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C954,22,24.3,"XXII, 24, 3",2,potestatem,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C955,22,24.5,"XXII, 24, 5",1,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C956,22,24.5,"XXII, 24, 5",2,regno,1,regnum,Падежная форма существительного regnum.,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C957,22,29.1,"XXII, 29, 1",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C958,22,29.1,"XXII, 29, 1",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C959,22,30.5,"XXII, 30, 5",1,potestate,1,potestas,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm
+C960,22,30.5,"XXII, 30, 5",2,regnum,1,regnum,,https://www.augustinus.it/latino/cdd/cdd_22_libro.htm

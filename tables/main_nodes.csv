@@ -1,0 +1,172 @@
+﻿case,word,target,count,group,degree,strength,among_top15_of
+main_N15_t043,Archelaus,0,16,1,6,3.3437149829336255,regno
+main_N15_t043,Argivus,0,16,1,9,5.476698268846639,regno
+main_N15_t043,Assyrius,0,44,1,14,8.235511210527251,imperium regno
+main_N15_t043,Laurens,0,12,1,9,4.903417015114654,regno
+main_N15_t043,Romanus,0,724,1,23,11.704250242244175,imperium
+main_N15_t043,Sicyonii,0,18,1,12,7.228346178127265,regno
+main_N15_t043,abstineo,0,299,4,11,5.556877859754242,seruitus
+main_N15_t043,adipiscor,0,46,7,3,1.3790286451889044,libertas
+main_N15_t043,administratio,0,69,5,18,10.302972979117314,rego gubernatio
+main_N15_t043,administro,0,122,5,29,16.335878653943116,rego gubernatio subdo
+main_N15_t043,advenio,0,266,2,3,1.413315537491944,regnum regno
+main_N15_t043,aeternus,0,4488,2,2,1.0073224845620494,regnum
+main_N15_t043,aetherius,0,29,3,5,2.85239575431022,principatus
+main_N15_t043,aliquaris,0,10,1,10,4.7458645681472325,potestas principatus
+main_N15_t043,antiquitas,0,34,6,15,7.729164938074236,auctoritas
+main_N15_t043,arbitrium,0,1154,7,4,1.9405637402144436,libertas
+main_N15_t043,arma,0,278,4,15,7.4334563914466205,dominor
+main_N15_t043,arx,0,36,1,28,13.877105886535869,dominatio libertas
+main_N15_t043,ascenderat,0,15,2,4,2.117273038351893,regnum
+main_N15_t043,ascensurus,0,17,2,5,2.8445810646511367,regnum
+main_N15_t043,auctoritas,1,1090,6,17,10.237498491919384,
+main_N15_t043,bellicus,0,27,1,23,11.695168469798247,dominatio
+main_N15_t043,caelestis,0,1067,3,7,3.8628296898100354,principatus
+main_N15_t043,canon,0,12,6,14,8.782971507941706,auctoritas
+main_N15_t043,canonicae,0,22,6,13,7.508421907010996,auctoritas
+main_N15_t043,canonicaris,0,11,6,13,7.976601152092362,auctoritas
+main_N15_t043,canonicus,0,42,6,9,5.129986968362987,auctoritas
+main_N15_t043,captiuati,0,14,1,14,7.275041845426901,dominatio principatus
+main_N15_t043,captivus,0,129,1,11,5.537212520385087,regno
+main_N15_t043,castigo,0,113,4,9,4.754486545339413,seruitus libertas
+main_N15_t043,ciuitas,0,2063,1,13,6.621953177861144,regno
+main_N15_t043,coerceo,0,51,4,28,14.188315565949468,dominor obtempero
+main_N15_t043,coheres,0,67,2,7,4.211007106897548,regnum
+main_N15_t043,colloco,0,127,3,3,1.413545758452917,principatus
+main_N15_t043,commodus,0,198,7,4,1.9748915195851022,consulo
+main_N15_t043,conjugalis,0,10,4,14,6.908100140727244,oboedio
+main_N15_t043,consulo,1,531,7,18,9.695212237494795,
+main_N15_t043,cunctus,0,595,5,12,6.236131484343849,gubernatio
+main_N15_t043,debello,0,55,1,15,7.638759206050437,regno
+main_N15_t043,devinco,0,33,1,7,3.2125671390313,libertas
+main_N15_t043,diabolus,0,2451,3,8,3.981176548628162,potestas
+main_N15_t043,dispenso,0,39,5,8,3.8448464076430806,gubernatio
+main_N15_t043,dispositio,0,106,5,12,6.258985089574312,gubernatio
+main_N15_t043,diuinaris,0,212,6,15,8.559999835732311,auctoritas
+main_N15_t043,domesticus,0,110,1,9,4.402191880786125,seruitium
+main_N15_t043,dominaris,0,82,4,16,7.731686257744805,dominor subdo
+main_N15_t043,dominatio,1,146,1,46,25.089037835044937,imperium potestas principatus impero dominor libertas subdo seruitium
+main_N15_t043,dominator,0,17,1,11,5.284513464442567,dominor
+main_N15_t043,dominor,1,588,4,33,17.56456738616746,imperium dominatio potestas impero rego regno servio seruio oboedio subdo
+main_N15_t043,eloquiis,0,62,6,11,6.810999608287878,auctoritas
+main_N15_t043,eloquiorum,0,60,6,15,9.301552541536743,auctoritas
+main_N15_t043,eloquium,0,393,6,11,6.609247633802063,auctoritas
+main_N15_t043,euacuetur,0,33,3,2,1.0475400078121646,potestas
+main_N15_t043,expedio,0,404,7,9,4.440460196242184,consulo
+main_N15_t043,expeto,0,78,7,5,2.5677164971432265,consulo
+main_N15_t043,famula,0,24,4,12,6.154093296050617,seruitium
+main_N15_t043,famulis,0,58,4,7,3.5592885858467644,seruitus
+main_N15_t043,famulo,0,71,4,17,9.005935016364829,impero servio seruio oboedio obtempero seruitium
+main_N15_t043,fastus,0,47,1,3,1.6268143135571793,dominatio
+main_N15_t043,flagito,0,147,7,7,3.406417977167178,consulo
+main_N15_t043,gubernaculum,0,12,5,12,5.995173428219382,rego
+main_N15_t043,gubernaris,0,28,5,24,12.887852345986317,imperium rego gubernatio
+main_N15_t043,gubernatio,1,44,5,18,10.649888318771954,
+main_N15_t043,guberno,0,118,5,16,8.715163508960904,rego gubernatio
+main_N15_t043,habitaculis,0,49,2,4,1.8916896409552422,regnum
+main_N15_t043,haereditas,0,94,2,5,3.223319109176633,regnum
+main_N15_t043,hereditas,0,682,2,5,3.2516606134296238,regnum
+main_N15_t043,heres,0,210,2,4,2.598998269799672,regnum
+main_N15_t043,humiliauit,0,66,4,1,0.5530566456117838,oboedio
+main_N15_t043,imperium,1,309,1,35,18.065038876301678,dominatio impero dominor seruitium
+main_N15_t043,impero,1,439,4,38,19.676458951287277,imperium dominor rego servio seruio oboedio obtempero subdo seruitium
+main_N15_t043,ingenuus,0,13,1,19,9.61677569309537,imperium seruitus libertas seruitium
+main_N15_t043,initium,0,880,1,1,0.4553595293268938,regno
+main_N15_t043,innato,0,13,4,7,3.494631019715983,libertas
+main_N15_t043,inoboedio,0,96,4,12,5.767574630106356,oboedio
+main_N15_t043,inordinatus,0,53,4,10,5.046200603169876,obtempero
+main_N15_t043,inquiro,0,344,7,5,2.6777087487230506,consulo
+main_N15_t043,insolentia,0,10,1,15,7.53729519004026,dominatio
+main_N15_t043,iubeo,0,1375,4,10,5.41183756829886,impero
+main_N15_t043,iussio,0,76,1,19,9.511306057116403,imperium
+main_N15_t043,iussum,0,14,4,28,14.361772494071648,imperium oboedio seruitium
+main_N15_t043,jubeo,0,844,4,15,8.086615436914183,impero obtempero
+main_N15_t043,jussio,0,36,1,17,8.739243437474494,imperium potestas impero
+main_N15_t043,latria,0,19,4,9,4.439421419570844,servio seruitus
+main_N15_t043,liberalis,0,62,1,19,9.453822405874632,libertas
+main_N15_t043,libertas,1,551,1,16,7.580072839430175,seruitus
+main_N15_t043,limito,0,45,1,4,1.9635143472542396,imperium
+main_N15_t043,magisterius,0,63,6,10,4.835024782608738,auctoritas
+main_N15_t043,militia,0,100,1,21,11.342424175753951,imperium dominatio seruitium
+main_N15_t043,milito,0,105,1,33,16.970266032356854,dominatio seruitus libertas
+main_N15_t043,mortal,0,354,3,3,1.466026887032562,regno
+main_N15_t043,necessitas,0,1346,7,5,2.2674244551467773,libertas
+main_N15_t043,neglego,0,408,7,10,5.1092860816536545,consulo
+main_N15_t043,nutus,0,124,4,29,14.553122889595665,impero rego servio obtempero subdo seruitium
+main_N15_t043,oboedienter,0,49,4,6,3.104301444723913,oboedio obtempero
+main_N15_t043,oboedientia,0,192,4,4,2.0258766180751127,oboedio libertas
+main_N15_t043,oboedimus,0,10,4,15,7.725300383585218,servio oboedio
+main_N15_t043,oboedio,1,640,4,25,13.339188650210591,impero dominor servio seruio obtempero seruitus subdo
+main_N15_t043,obsequor,0,99,4,16,8.181052028708152,seruitium
+main_N15_t043,obtemperaris,0,76,4,18,9.153672585371494,seruio obtempero consulo
+main_N15_t043,obtempero,1,212,4,31,16.470188422741987,impero rego servio seruio oboedio subdo
+main_N15_t043,obtineo,0,278,1,9,4.433987782501761,principatus
+main_N15_t043,officium,0,585,7,12,5.908861413026,consulo seruitium
+main_N15_t043,omnipotentia,0,35,5,13,6.779629716600587,gubernatio
+main_N15_t043,onus,0,379,4,1,0.43880215586051113,seruitus
+main_N15_t043,operamur,0,56,4,9,4.457409570096267,seruio
+main_N15_t043,opifex,0,80,5,11,5.4415619434310445,gubernatio
+main_N15_t043,oraculum,0,57,6,14,8.063593031889724,auctoritas
+main_N15_t043,ordinatio,0,97,5,13,7.118321190679107,gubernatio
+main_N15_t043,ordinatissima,0,12,5,12,6.460792046737732,gubernatio
+main_N15_t043,ordino,0,604,5,11,6.018485232384899,rego
+main_N15_t043,pagina,0,46,6,11,6.464617467438414,auctoritas
+main_N15_t043,penis,0,50,1,4,1.856149555375132,principatus
+main_N15_t043,permitto,0,1052,4,7,3.4684696360233294,potestas
+main_N15_t043,possideo,0,1052,2,4,2.1507024042236713,regnum
+main_N15_t043,potens,0,278,4,13,6.2575920439908765,imperium
+main_N15_t043,potentatus,0,17,1,20,10.037171727415636,dominatio
+main_N15_t043,potestas,1,3046,3,15,7.084469608792276,principatus
+main_N15_t043,praeclaris,0,44,1,11,5.463676371729844,seruitium
+main_N15_t043,praedestinatis,0,20,2,3,1.5019812477426093,regnum
+main_N15_t043,praedestino,0,117,2,5,2.542243032150546,regnum
+main_N15_t043,praepono,0,635,7,16,8.115738518166221,principatus rego consulo subdo
+main_N15_t043,praescientia,0,51,5,4,2.0026961623337005,potestas
+main_N15_t043,praesideo,0,70,7,18,8.612343012911941,rego consulo
+main_N15_t043,princeps,0,1082,3,7,3.760674881947262,potestas principatus
+main_N15_t043,principatus,1,159,3,20,10.243400522703139,potestas
+main_N15_t043,prohibeo,0,1049,4,10,5.202638458409464,obtempero
+main_N15_t043,prouincial,0,25,1,21,10.879968495539464,potestas
+main_N15_t043,providentia,0,141,5,15,8.39284280976729,gubernatio
+main_N15_t043,provideo,0,245,5,17,9.168104968241316,gubernatio
+main_N15_t043,re-publico,0,12,1,18,8.863198862377379,seruitium
+main_N15_t043,rector,0,190,3,10,4.984047644335846,potestas principatus rego
+main_N15_t043,regimi,0,14,5,18,9.598173552720342,gubernatio
+main_N15_t043,regno,1,766,1,16,7.770957824385861,regnum dominor
+main_N15_t043,regnum,1,3261,2,14,6.6922019561418296,regno
+main_N15_t043,rego,1,539,5,35,19.133589396531224,potestas impero dominor gubernatio servio seruio obtempero subdo
+main_N15_t043,religio,0,564,6,9,4.466465512749342,consulo
+main_N15_t043,reluctor,0,52,4,17,8.236554674804552,libertas
+main_N15_t043,requiro,0,741,7,5,2.487815295168768,consulo
+main_N15_t043,resisto,0,791,4,14,6.806028026762671,obtempero
+main_N15_t043,reuelatur,0,55,2,4,1.9398308058628595,regnum
+main_N15_t043,rex,0,2350,1,13,6.561505031779063,regno
+main_N15_t043,sacrificaris,0,50,4,8,3.9061737197772697,seruio
+main_N15_t043,saluberrima,0,23,6,13,7.028153003298162,auctoritas
+main_N15_t043,seruiendo,0,23,4,16,8.004846725474643,servio seruitus
+main_N15_t043,seruilis,0,82,4,7,3.547829779465432,oboedio seruitus
+main_N15_t043,seruiliter,0,29,4,13,6.399429852415436,servio seruitus
+main_N15_t043,seruio,1,583,4,26,13.810457549414693,impero dominor rego servio oboedio obtempero seruitus subdo
+main_N15_t043,seruitium,1,27,1,35,18.70573770851728,imperium dominatio impero libertas subdo
+main_N15_t043,seruitus,1,544,4,15,7.290461057933359,servio seruio libertas
+main_N15_t043,servio,1,901,4,28,14.79901689979561,impero dominor seruio oboedio obtempero seruitus subdo
+main_N15_t043,subdo,1,687,4,41,21.782733157581752,dominatio potestas principatus impero dominor rego servio seruio oboedio obtempero seruitium
+main_N15_t043,subiectum,0,155,4,9,4.494701413889296,servio seruio subdo
+main_N15_t043,subjectus,0,20,1,23,11.031357082829224,imperium dominatio
+main_N15_t043,subjugo,0,47,1,28,14.861119346816697,dominatio dominor
+main_N15_t043,sublimis,0,211,3,9,4.710837580062793,subdo
+main_N15_t043,terra,0,9645,2,3,1.4629149748883377,regnum
+main_N15_t043,terrestris,0,101,3,5,2.8518464018825007,principatus
+main_N15_t043,testificatio,0,25,6,15,8.019836119847646,auctoritas
+main_N15_t043,tractator,0,51,6,15,9.399809105644334,auctoritas
+main_N15_t043,transfero,0,530,3,3,1.4016353882671155,principatus
+main_N15_t043,tribuo,0,1115,4,8,3.885024743250293,potestas
+main_N15_t043,tueor,0,313,1,6,2.9123935844762734,consulo
+main_N15_t043,tyrannicus,0,14,1,21,11.18853160752812,dominatio
+main_N15_t043,uictoria,0,362,1,3,1.5660048421275647,regno
+main_N15_t043,uti,0,296,4,12,6.320635379213573,seruio
+main_N15_t043,utilis,0,678,7,11,5.552034856585005,consulo
+main_N15_t043,utilitas,0,332,7,12,6.033643104138102,consulo
+main_N15_t043,uto,0,1088,4,12,6.346070776279294,seruio
+main_N15_t043,veneficium,0,28,1,9,4.3988288642738445,seruitus
+main_N15_t043,vindico,0,310,4,12,5.734277951177016,dominor

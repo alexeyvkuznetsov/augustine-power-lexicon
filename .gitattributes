@@ -1,0 +1,7 @@
+*.csv -text
+*.ipynb -text
+*.png binary
+*.py text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+REVISION.txt export-subst

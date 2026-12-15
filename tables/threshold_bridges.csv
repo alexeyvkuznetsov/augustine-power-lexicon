@@ -1,0 +1,3 @@
+﻿case,threshold,next_threshold,outside,inside,weight
+main_N15_t043,0.43,0.44,onus,seruitus,0.43880215586051113
+control_N15_t045,0.45,0.46,initium,regno,0.4553595293268938
