@@ -26,7 +26,9 @@ from .settings import (
 def save(data, name):
     TABLES.mkdir(parents=True, exist_ok=True)
     data = pd.DataFrame(data)
-    data.to_csv(TABLES / (name + ".csv"), encoding="utf-8-sig", index=False, lineterminator="\n")
+    data.to_csv(
+        TABLES / (name + ".csv"), encoding="utf-8-sig", index=False, lineterminator="\n"
+    )
     return data
 
 
@@ -155,7 +157,9 @@ class Network:
             seed=self.seed,
             Q=self.q[self.seed],
             distance=self.dist[self.seed],
-            medoid_repeats=int(np.all(self.labels == self.labels[self.seed], axis=1).sum()),
+            medoid_repeats=int(
+                np.all(self.labels == self.labels[self.seed], axis=1).sum()
+            ),
             partitions=len(set(map(tuple, self.labels))),
         )
 
@@ -238,19 +242,21 @@ def build(
     reference=None,
     change="",
     design="standard",
-    omit_seed=None,
-    drop_nodes=(),
+    omit_lemma=None,
 ):
     """Подбор связей и повторная оптимизация. Правила t43 и knn10 фиксируют параметр."""
-    terms = [w for w in (MAIN if scope == "main" else CONTROL) if w not in (change, omit_seed)]
-    # omit_seed убирает исходный ключ из словника, но оставляет среди допустимых соседей.
+    targets = MAIN if scope == "main" else CONTROL
+    # При исключении леммы её написания остаются допустимыми соседями.
+    if omit_lemma is not None and omit_lemma not in {LEMMA[w] for w in targets}:
+        raise ValueError(f"Нет такой целевой леммы: {omit_lemma}")
+    terms = [w for w in targets if w != change and LEMMA[w] != omit_lemma]
     blocked = (
         [change]
         if change in ("servio", "seruio")
         else (["obtemperaris"] if change == "exclude_obtemperaris" else [])
     )
     words, g, t, k, scan = graph_for(
-        nn, terms, n, rule, blocked, len(reference.links) if reference else None, drop_nodes
+        nn, terms, n, rule, blocked, len(reference.links) if reference else None
     )
     if change.startswith("trim_") or change in ("rare", "rare_except_innato"):
         # Удаление вершин из уже готового графа, без пополнения списков.
@@ -269,9 +275,13 @@ def build(
     assert not set(blocked) & set(words)
     param = f"t{round(t * 100):03}" if t else f"knn{k}"
     name = f"{scope}_N{n}_{param}"
+    if omit_lemma:
+        name += "_without_" + omit_lemma
     if change:
         name += "_" + ("omit_" + change if change in ("servio", "seruio") else change)
-    return Network(name, scope, n, terms, words, g, t, k, scan, change, design).analyse()
+    return Network(
+        name, scope, n, terms, words, g, t, k, scan, change, design
+    ).analyse()
 
 
 def write_tables(data, prefix=""):
@@ -288,7 +298,9 @@ def main_tables(nn, net, stats):
     rows.pop("blocks")
     rows["summary"] = [net.overview(net)]
     for row in rows["nodes"]:
-        row["among_top15_of"] = " ".join(t for t in net.terms if row["word"] in nn.top(t, N))
+        row["among_top15_of"] = " ".join(
+            t for t in net.terms if row["word"] in nn.top(t, N)
+        )
     write_tables(rows, "main_")
     pairs = []
     for a, b in combinations(net.terms, 2):
@@ -302,7 +314,9 @@ def main_tables(nn, net, stats):
             )
         )
     order = sorted(net.terms, key=net.med.get)
-    sim = pd.DataFrame([[nn.sim(a, b) for b in order] for a in order], index=order, columns=order)
+    sim = pd.DataFrame(
+        [[nn.sim(a, b) for b in order] for a in order], index=order, columns=order
+    )
     for matrix, name in [(sim, "similarity"), (net.matrix(order), "together")]:
         save(matrix.rename_axis("key").reset_index(), "main_" + name + "_matrix")
     return save(pairs, "pairwise_similarity"), sim
@@ -328,7 +342,12 @@ def local_graphs(nn, net):
                 )
         for w in graph:
             rows["nodes"].append(
-                dict(center=a, word=w, level=graph.nodes[w]["level"], main_group=net.med.get(w, ""))
+                dict(
+                    center=a,
+                    word=w,
+                    level=graph.nodes[w]["level"],
+                    main_group=net.med.get(w, ""),
+                )
             )
         for u, v, d in graph.edges(data=True):
             rows["edges"].append(dict(center=a, a=u, b=v, **d))
@@ -353,7 +372,9 @@ def standard(nn, scope):
 
 
 def higher(nn, net):
-    extra = build(nn, net.n, net.scope, "t" + str(round(net.t * 100) + 1), design="higher")
+    extra = build(
+        nn, net.n, net.scope, "t" + str(round(net.t * 100) + 1), design="higher"
+    )
     largest = max(extra.graph.connected_components(), key=len)
     core = {extra.words[i] for i in largest}
     lost = [
@@ -380,7 +401,7 @@ def filter_tests(nn, t, k):
 
 
 def diagnostic(nn):
-    """В том числе прежние k и соседние значения. Не повторяем стандартные графы."""
+    """Соседние значения k, фиксированные параметры и чувствительность к отдельным узлам."""
     for scope, n, k in [
         ("main", 10, 5),
         ("main", 20, 12),
@@ -388,7 +409,7 @@ def diagnostic(nn):
         ("control", 15, 8),
         ("control", 20, 12),
     ]:
-        yield build(nn, n, scope, f"knn{k}", design="previous_parameter")
+        yield build(nn, n, scope, f"knn{k}", design="diagnostic")
     for n, rule, change in [
         (10, "t43", ""),
         (20, "t43", ""),
@@ -446,7 +467,9 @@ def compare(nn, nets):
                             **similarity(nn, a, b),
                             a_present=int(a in g.idx),
                             b_present=int(b in g.idx),
-                            edge=int(tuple(sorted((a, b))) in g.links) if present else "",
+                            edge=int(tuple(sorted((a, b))) in g.links)
+                            if present
+                            else "",
                             together=g.together(a, b) if present else "",
                             runs=REPEATS,
                         )

@@ -1,6 +1,5 @@
-"""Оформление из рабочего дашборда. Эти SVG не используются как рисунки статьи."""
+"""Координаты общих сетей и шесть матриц для автономного дашборда."""
 
-import matplotlib as mpl
 from .settings import MAIN as FULL
 
 PRIMARY = [
@@ -80,7 +79,9 @@ def positions(nodes, edges):
     A = np.zeros((len(p), len(p)))
     for a, b, w in edges[["a", "b", "weight"]].itertuples(index=False, name=None):
         i, j = loc[a], loc[b]
-        A[i, j] = A[j, i] = w * (1 if nodes.group.iloc[i] == nodes.group.iloc[j] else 0.15)
+        A[i, j] = A[j, i] = w * (
+            1 if nodes.group.iloc[i] == nodes.group.iloc[j] else 0.15
+        )
     for w, xy in ANCHORS.items():
         p[loc[w]] = xy
     fixed = [loc[w] for w in ANCHORS]
@@ -93,12 +94,17 @@ def positions(nodes, edges):
         for w, xy in ANCHORS.items():
             offset = p - np.array(xy)
             r = np.sqrt(
-                (offset[:, 0] / (max(54, len(w) * 6.5 + 30))) ** 2 + (offset[:, 1] / 41) ** 2
+                (offset[:, 0] / (max(54, len(w) * 6.5 + 30))) ** 2
+                + (offset[:, 1] / 41) ** 2
             )
             drift += offset * np.maximum(0, 1.22 - r[:, None]) * 80
         limit = 9 * (1 - step / 540) + 0.01
         drift[fixed] = 0
-        p += drift * limit / np.maximum(np.linalg.norm(drift, axis=1, keepdims=True), limit)
+        p += (
+            drift
+            * limit
+            / np.maximum(np.linalg.norm(drift, axis=1, keepdims=True), limit)
+        )
         p = np.clip(p, [25, 20], [1302, 869])
     return {w: tuple(xy) for w, xy in zip(names, p)}
 
@@ -110,98 +116,6 @@ def align(main, other):
     return other.map({c.columns[b]: c.index[a] for a, b in zip(i, j)})
 
 
-HIGHLIGHTS = [
-    ("impero", "obtempero"),
-    ("impero", "oboedio"),
-    ("impero", "servio"),
-    ("impero", "seruio"),
-    ("impero", "subdo"),
-    ("impero", "seruitus"),
-    ("impero", "seruitium"),
-    ("impero", "consulo"),
-    ("impero", "libertas"),
-    ("imperium", "seruitium"),
-    ("dominatio", "seruitium"),
-    ("seruitus", "seruitium"),
-    ("seruitus", "libertas"),
-    ("libertas", "seruitium"),
-    ("gubernatio", "administratio"),
-    ("rego", "administratio"),
-    ("rego", "gubernatio"),
-    ("impero", "rego"),
-    ("rego", "subdo"),
-    ("potestas", "principatus"),
-]
-
-
-def chart(pairs, out):
-    frame = pairs.set_index(["a", "b"])
-    mat = frame.loc[HIGHLIGHTS, PRIMARY].to_numpy(dtype=int)
-    fig, ax = plt.subplots(figsize=(12.2, 10.1))
-    fig.subplots_adjust(left=0.32, right=0.985, top=0.886, bottom=0.02)
-    cmap = LinearSegmentedColormap.from_list("sea", ["#edf3f6", "#b8ddd8", "#43918f", "#00464b"])
-    ax.imshow(mat, vmin=0, vmax=50, cmap=cmap, aspect="auto")
-    ax.set_xticks(
-        range(6),
-        ["N = 10", "N = 15", "N = 20", "N = 10", "N = 15", "N = 20"],
-        fontsize=12,
-        color=INK,
-    )
-    ax.xaxis.tick_top()
-    ax.set_yticks(
-        range(len(mat)),
-        [" – ".join(k) for k in HIGHLIGHTS],
-        fontsize=12.4,
-        color=INK,
-        style="italic",
-    )
-    ax.tick_params(pad=9, length=0)
-    for sp in ax.spines.values():
-        sp.set_visible(False)
-    for x in range(1, 6):
-        ax.axvline(x - 0.5, color="white", lw=6 if x == 3 else 1.7)
-    for y in range(1, len(mat)):
-        ax.axhline(y - 0.5, color="white", lw=4 if y in [5, 9, 11, 14] else 1.7)
-    for (i, j), val in np.ndenumerate(mat):
-        ax.text(
-            j,
-            i,
-            str(val),
-            ha="center",
-            va="center",
-            fontsize=13,
-            weight="bold",
-            color="white" if val >= 31 else INK,
-        )
-    for x, title, sub in [
-        (0.25, "Порог сходства", "0,48                0,43                0,42"),
-        (0.75, "Ближайшие соседи", "k = 6               k = 10               k = 13"),
-    ]:
-        ax.text(
-            x,
-            1.108,
-            title,
-            transform=ax.transAxes,
-            ha="center",
-            va="center",
-            size=14,
-            weight="bold",
-            color="#005556",
-        )
-    for j, cap in enumerate(["0,48", "0,43", "0,42", "k = 6", "k = 10", "k = 13"]):
-        ax.text(
-            (j + 0.5) / 6,
-            1.068,
-            cap,
-            transform=ax.transAxes,
-            ha="center",
-            va="center",
-            size=11,
-            color="#466171",
-        )
-    export(fig, out, "stability")
-
-
 def matrix(pairs, colors, case, out):
     words = sorted(FULL, key=lambda w: colors[w])
     pos = {w: i for i, w in enumerate(words)}
@@ -211,7 +125,9 @@ def matrix(pairs, colors, case, out):
         m[i, j] = m[j, i] = v
     fig, ax = plt.subplots(figsize=(11.3, 10.65))
     fig.subplots_adjust(left=0.17, bottom=0.16, right=0.99, top=0.985)
-    cmap = LinearSegmentedColormap.from_list("sea", ["#edf3f6", "#b8ddd8", "#43918f", "#00464b"])
+    cmap = LinearSegmentedColormap.from_list(
+        "sea", ["#edf3f6", "#b8ddd8", "#43918f", "#00464b"]
+    )
     ax.imshow(m, vmin=0, vmax=50, cmap=cmap, aspect="auto")
     ax.set_xticks(
         range(len(words)),
@@ -256,7 +172,9 @@ def prepare(folder, out):
     main = nodes[nodes.case == "main_N15_t043"].copy()
     colors = main.set_index("word").group
     pos = positions(main, edges[edges.case == "main_N15_t043"])
-    alternative = align(colors, nodes[nodes.case == "main_N15_knn10"].set_index("word").group)
+    alternative = align(
+        colors, nodes[nodes.case == "main_N15_knn10"].set_index("word").group
+    )
     pd.DataFrame(
         [
             dict(
@@ -269,9 +187,11 @@ def prepare(folder, out):
             for w, (x, y) in pos.items()
         ]
     ).to_csv(
-        folder / "dashboard_layout.csv", index=False, encoding="utf-8-sig", lineterminator="\n"
+        folder / "dashboard_layout.csv",
+        index=False,
+        encoding="utf-8-sig",
+        lineterminator="\n",
     )
     with mpl.rc_context({"svg.hashsalt": "augustine", "font.family": "DejaVu Sans"}):
-        chart(pairs, out)
         for case in PRIMARY:
             matrix(pairs, colors, case, out)

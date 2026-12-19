@@ -18,7 +18,8 @@ SEED = 42  # только для рисунков
 TABLES = ROOT / "tables"
 FIGURES = ROOT / "figures"
 assert len(MAIN) == len(set(MAIN)) == 21 and len(set(LEMMA.values())) == 20 and len(CONTROL) == 12
-assert "administratio" in CONTROL
+LEMMA_NAMES = list(dict.fromkeys(LEMMA.values()))
+EXTRA_RUNS = 500
 
 BLOCKS = {
     "governance": "administratio gubernatio rego",

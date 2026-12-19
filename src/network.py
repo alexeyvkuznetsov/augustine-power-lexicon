@@ -7,11 +7,8 @@ import leidenalg as la
 from .settings import GRID, REPEATS, ITERATIONS
 
 
-def graph_for(nn, terms, n, rule, drop, reference_edges, drop_nodes=()):
+def graph_for(nn, terms, n, rule, drop, reference_edges):
     words = nn.nodes(terms, n, drop)
-    if drop_nodes:
-        assert set(drop_nodes) <= set(words) - set(terms)
-        words = sorted(set(words) - set(drop_nodes))
     x = nn.x[[nn.idx[w] for w in words]]
     sim = x @ x.T
     np.fill_diagonal(sim, -np.inf)
@@ -26,13 +23,17 @@ def graph_for(nn, terms, n, rule, drop, reference_edges, drop_nodes=()):
             first[np.triu_indices(len(words), 1)], minlength=len(words)
         ).cumsum()
         k = (
-            min(range(1, len(words)), key=lambda i: (abs(edge_counts[i] - reference_edges), i))
+            min(
+                range(1, len(words)),
+                key=lambda i: (abs(edge_counts[i] - reference_edges), i),
+            )
             if rule == "knnclosest"
             else int(rule[3:])
         )
         mask = first <= k
         sweep = [
-            dict(k=i, edges=int(edge_counts[i]), selected=int(i == k)) for i in range(1, len(words))
+            dict(k=i, edges=int(edge_counts[i]), selected=int(i == k))
+            for i in range(1, len(words))
         ]
     else:
         if rule == "auto":
@@ -66,6 +67,16 @@ def graph_for(nn, terms, n, rule, drop, reference_edges, drop_nodes=()):
 
 
 # %% Разбиения Лейдена и выбор медоида
+def partition(g, seed):
+    return la.find_partition(
+        g,
+        la.ModularityVertexPartition,
+        weights=g.es["weight"],
+        seed=seed,
+        n_iterations=ITERATIONS,
+    )
+
+
 def series(words, g, terms):
     # Номера сообществ внутри каждого запуска назначаются в порядке целевых слов.
     # Числа в разных запусках сравниваются только через совместную принадлежность.
@@ -74,13 +85,7 @@ def series(words, g, terms):
     labels = []
     qs = []
     for seed in range(REPEATS):
-        part = la.find_partition(
-            g,
-            la.ModularityVertexPartition,
-            weights=g.es["weight"],
-            seed=seed,
-            n_iterations=ITERATIONS,
-        )
+        part = partition(g, seed)
         p = part.membership
         q = g.modularity(p, weights="weight")
         assert abs(q - part.quality()) < 1e-10
@@ -98,7 +103,8 @@ def series(words, g, terms):
     distances = np.where(pairs, REPEATS - votes, votes).mean(axis=1) / REPEATS
     median = np.median(qs)
     best = min(
-        range(REPEATS), key=lambda s: (round(float(distances[s]), 12), abs(qs[s] - median), s)
+        range(REPEATS),
+        key=lambda s: (round(float(distances[s]), 12), abs(qs[s] - median), s),
     )
     counts = np.full((len(words), len(words)), REPEATS, dtype=int)
     counts[i, j] = counts[j, i] = votes

@@ -1,0 +1,43 @@
+﻿case,reference,omitted,N,targets,nodes,edges,components,groups,retained_keys,missing_nodes,lost_edges,gained_edges
+main_N15_t043,main_N15_t043,,15,21,178,1216,1,7,,,0,0
+main_N15_knn10,main_N15_knn10,,15,21,178,1208,1,6,,,0,0
+main_N15_t043_without_imperium,main_N15_t043,imperium,15,20,174,1158,1,7,imperium,Romanus iussio limito potens,58,0
+main_N15_knn10_without_imperium,main_N15_knn10,imperium,15,20,174,1175,1,6,imperium,Romanus iussio limito potens,48,15
+main_N15_t043_without_dominatio,main_N15_t043,dominatio,15,20,173,1139,1,7,dominatio,bellicus fastus insolentia potentatus tyrannicus,77,0
+main_N15_knn10_without_dominatio,main_N15_knn10,dominatio,15,20,173,1170,1,6,dominatio,bellicus fastus insolentia potentatus tyrannicus,70,32
+main_N15_t043_without_regnum,main_N15_t043,regnum,15,20,165,1180,1,6,regnum,aeternus ascenderat ascensurus coheres habitaculis haereditas hereditas heres possideo praedestinatis praedestino reuelatur terra,36,0
+main_N15_knn10_without_regnum,main_N15_knn10,regnum,15,20,165,1123,1,6,regnum,aeternus ascenderat ascensurus coheres habitaculis haereditas hereditas heres possideo praedestinatis praedestino reuelatur terra,105,20
+main_N15_t043_without_potestas,main_N15_t043,potestas,15,20,172,1166,1,7,potestas,diabolus euacuetur permitto praescientia prouincial tribuo,50,0
+main_N15_knn10_without_potestas,main_N15_knn10,potestas,15,20,172,1167,1,6,potestas,diabolus euacuetur permitto praescientia prouincial tribuo,66,25
+main_N15_t043_without_principatus,main_N15_t043,principatus,15,20,171,1181,1,7,principatus,aetherius caelestis colloco obtineo penis terrestris transfero,35,0
+main_N15_knn10_without_principatus,main_N15_knn10,principatus,15,20,171,1159,1,6,principatus,aetherius caelestis colloco obtineo penis terrestris transfero,74,25
+main_N15_t043_without_impero,main_N15_t043,impero,15,20,177,1206,1,7,impero,iubeo,10,0
+main_N15_knn10_without_impero,main_N15_knn10,impero,15,20,177,1203,1,6,impero,iubeo,11,6
+main_N15_t043_without_dominor,main_N15_t043,dominor,15,20,175,1178,1,7,dominor,arma dominator vindico,38,0
+main_N15_knn10_without_dominor,main_N15_knn10,dominor,15,20,175,1181,1,6,dominor,arma dominator vindico,37,10
+main_N15_t043_without_rego,main_N15_t043,rego,15,20,177,1202,1,7,rego,gubernaculum,14,0
+main_N15_knn10_without_rego,main_N15_knn10,rego,15,20,177,1199,1,6,rego,gubernaculum,12,3
+main_N15_t043_without_regno,main_N15_t043,regno,15,20,167,1138,1,7,regno,Archelaus Argivus Laurens Sicyonii captivus ciuitas debello initium mortal rex uictoria,78,0
+main_N15_knn10_without_regno,main_N15_knn10,regno,15,20,167,1125,1,6,regno,Archelaus Argivus Laurens Sicyonii captivus ciuitas debello initium mortal rex uictoria,116,33
+main_N15_t043_without_gubernatio,main_N15_t043,gubernatio,15,20,172,1138,1,7,gubernatio,cunctus dispenso dispositio omnipotentia opifex providentia,78,0
+main_N15_knn10_without_gubernatio,main_N15_knn10,gubernatio,15,20,172,1166,1,6,gubernatio,cunctus dispenso dispositio omnipotentia opifex providentia,65,23
+main_N15_t043_without_auctoritas,main_N15_t043,auctoritas,15,20,162,1104,1,6,,antiquitas auctoritas canon canonicae canonicaris canonicus diuinaris eloquiis eloquiorum eloquium magisterius oraculum pagina saluberrima testificatio tractator,112,0
+main_N15_knn10_without_auctoritas,main_N15_knn10,auctoritas,15,20,162,1115,1,5,,antiquitas auctoritas canon canonicae canonicaris canonicus diuinaris eloquiis eloquiorum eloquium magisterius oraculum pagina saluberrima testificatio tractator,104,11
+main_N15_t043_without_servio,main_N15_t043,servio,15,19,174,1178,1,7,servio seruio,operamur sacrificaris uti uto,38,0
+main_N15_knn10_without_servio,main_N15_knn10,servio,15,19,174,1180,1,6,servio seruio,operamur sacrificaris uti uto,40,12
+main_N15_t043_without_oboedio,main_N15_t043,oboedio,15,20,175,1189,1,7,oboedio,conjugalis humiliauit inoboedio,27,0
+main_N15_knn10_without_oboedio,main_N15_knn10,oboedio,15,20,175,1186,1,6,oboedio,conjugalis humiliauit inoboedio,34,12
+main_N15_t043_without_obtempero,main_N15_t043,obtempero,15,20,175,1181,1,7,obtempero,inordinatus prohibeo resisto,35,0
+main_N15_knn10_without_obtempero,main_N15_knn10,obtempero,15,20,175,1187,1,6,obtempero,inordinatus prohibeo resisto,34,13
+main_N15_t043_without_consulo,main_N15_t043,consulo,15,20,166,1145,1,6,,commodus consulo expedio expeto flagito inquiro neglego religio requiro tueor utilis utilitas,71,0
+main_N15_knn10_without_consulo,main_N15_knn10,consulo,15,20,166,1132,1,5,,commodus consulo expedio expeto flagito inquiro neglego religio requiro tueor utilis utilitas,95,19
+main_N15_t043_without_servitus,main_N15_t043,servitus,15,20,174,1188,1,7,seruitus,abstineo famulis onus veneficium,28,0
+main_N15_knn10_without_servitus,main_N15_knn10,servitus,15,20,174,1179,1,6,seruitus,abstineo famulis onus veneficium,44,15
+main_N15_t043_without_libertas,main_N15_t043,libertas,15,20,171,1158,1,7,libertas,adipiscor arbitrium devinco innato liberalis necessitas reluctor,58,0
+main_N15_knn10_without_libertas,main_N15_knn10,libertas,15,20,171,1160,1,6,libertas,adipiscor arbitrium devinco innato liberalis necessitas reluctor,79,31
+main_N15_t043_without_subdo,main_N15_t043,subdo,15,20,177,1206,1,7,subdo,sublimis,10,0
+main_N15_knn10_without_subdo,main_N15_knn10,subdo,15,20,177,1203,1,6,subdo,sublimis,15,10
+main_N15_t043_without_servitium,main_N15_t043,servitium,15,20,173,1155,1,7,seruitium,domesticus famula obsequor praeclaris re-publico,61,0
+main_N15_knn10_without_servitium,main_N15_knn10,servitium,15,20,173,1173,1,6,seruitium,domesticus famula obsequor praeclaris re-publico,55,20
+main_N15_t043_without_administratio,main_N15_t043,administratio,15,20,171,1122,1,7,administratio,creatura infimus materia ordo uniuersitas universitas uolubilis,94,0
+main_N15_knn10_without_administratio,main_N15_knn10,administratio,15,20,171,1156,1,6,administratio,creatura infimus materia ordo uniuersitas universitas uolubilis,76,24

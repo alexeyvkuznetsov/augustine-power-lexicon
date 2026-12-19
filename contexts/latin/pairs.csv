@@ -1,46 +1,191 @@
-﻿a,b,cosine,rank_b_in_a,rank_a_in_b,same_group_out_of_50
-impero,rego,0.587485732,8,7,0
-impero,gubernatio,0.309159658,254,489,0
-impero,auctoritas,0.193022726,949,1504,0
-impero,servio,0.626840818,3,5,50
-impero,seruio,0.621715926,4,3,50
-impero,oboedio,0.52382642,15,15,50
-impero,obtempero,0.725432874,1,1,50
-impero,consulo,0.284190748,344,702,0
-impero,administratio,0.354244128,135,403,0
-rego,gubernatio,0.52659846,23,15,50
-rego,auctoritas,0.148430305,1779,2144,0
-rego,servio,0.517195105,26,14,0
-rego,seruio,0.580482357,10,5,0
-rego,oboedio,0.400615732,101,67,0
-rego,obtempero,0.633541157,5,4,0
-rego,consulo,0.398442119,105,150,0
-rego,administratio,0.591032001,6,15,50
-gubernatio,auctoritas,0.295399404,548,558,0
-gubernatio,servio,0.134298431,2450,1453,0
-gubernatio,seruio,0.118153568,2729,1742,0
-gubernatio,oboedio,0.215611472,1195,667,0
-gubernatio,obtempero,0.152143643,2148,1486,0
-gubernatio,consulo,0.292300127,565,637,0
-gubernatio,administratio,0.777126976,1,2,50
-auctoritas,servio,-0.04631583,5989,5303,0
-auctoritas,seruio,-0.069217079,6499,6021,0
-auctoritas,oboedio,0.055955057,3831,2549,0
-auctoritas,obtempero,0.066235698,3632,2968,0
-auctoritas,consulo,0.178610187,1697,1906,0
-auctoritas,administratio,0.176828174,1719,1759,0
-servio,seruio,0.849991585,1,1,50
-servio,oboedio,0.646025103,2,2,50
-servio,obtempero,0.582675085,6,8,50
-servio,consulo,0.310268473,186,506,0
-servio,administratio,0.216983392,582,1354,0
-seruio,oboedio,0.568639611,7,6,50
-seruio,obtempero,0.550690399,9,11,50
-seruio,consulo,0.416808554,46,104,0
-seruio,administratio,0.197783694,808,1536,0
-oboedio,obtempero,0.577206232,4,9,50
-oboedio,consulo,0.164843924,1097,2118,0
-oboedio,administratio,0.111082438,1710,2777,0
-obtempero,consulo,0.423084163,56,88,0
-obtempero,administratio,0.227199105,690,1260,0
-consulo,administratio,0.2985989,587,676,0
+﻿a,b,sections_a,sections_b,both,loci
+imperium,dominatio,4,1,0,
+imperium,regnum,4,1,0,
+imperium,potestas,4,5,1,"XIX, 25"
+imperium,principatus,4,1,0,
+imperium,impero,4,13,3,"XIX, 24 | XIX, 25 | XIX, 27"
+imperium,dominor,4,6,1,"XIX, 27"
+imperium,rego,4,4,0,
+imperium,regno,4,1,1,"XIX, 27"
+imperium,gubernatio,4,0,0,
+imperium,auctoritas,4,1,0,
+imperium,servio,4,11,1,"XIX, 25"
+imperium,oboedio,4,7,2,"XIX, 24 | XIX, 27"
+imperium,obtempero,4,5,0,
+imperium,consulo,4,3,0,
+imperium,servitus,4,5,0,
+imperium,libertas,4,0,0,
+imperium,subdo,4,11,1,"XIX, 27"
+imperium,servitium,4,0,0,
+imperium,administratio,4,1,0,
+dominatio,regnum,1,1,1,"XIX, 12, 2"
+dominatio,potestas,1,5,0,
+dominatio,principatus,1,1,0,
+dominatio,impero,1,13,1,"XIX, 12, 2"
+dominatio,dominor,1,6,0,
+dominatio,rego,1,4,0,
+dominatio,regno,1,1,0,
+dominatio,gubernatio,1,0,0,
+dominatio,auctoritas,1,1,0,
+dominatio,servio,1,11,0,
+dominatio,oboedio,1,7,0,
+dominatio,obtempero,1,5,1,"XIX, 12, 2"
+dominatio,consulo,1,3,1,"XIX, 12, 2"
+dominatio,servitus,1,5,0,
+dominatio,libertas,1,0,0,
+dominatio,subdo,1,11,0,
+dominatio,servitium,1,0,0,
+dominatio,administratio,1,1,0,
+regnum,potestas,1,5,0,
+regnum,principatus,1,1,0,
+regnum,impero,1,13,1,"XIX, 12, 2"
+regnum,dominor,1,6,0,
+regnum,rego,1,4,0,
+regnum,regno,1,1,0,
+regnum,gubernatio,1,0,0,
+regnum,auctoritas,1,1,0,
+regnum,servio,1,11,0,
+regnum,oboedio,1,7,0,
+regnum,obtempero,1,5,1,"XIX, 12, 2"
+regnum,consulo,1,3,1,"XIX, 12, 2"
+regnum,servitus,1,5,0,
+regnum,libertas,1,0,0,
+regnum,subdo,1,11,0,
+regnum,servitium,1,0,0,
+regnum,administratio,1,1,0,
+potestas,principatus,5,1,1,"XIX, 15"
+potestas,impero,5,13,2,"XIX, 23, 4 | XIX, 25"
+potestas,dominor,5,6,1,"XIX, 15"
+potestas,rego,5,4,0,
+potestas,regno,5,1,0,
+potestas,gubernatio,5,0,0,
+potestas,auctoritas,5,1,0,
+potestas,servio,5,11,2,"XIX, 15 | XIX, 25"
+potestas,oboedio,5,7,0,
+potestas,obtempero,5,5,0,
+potestas,consulo,5,3,0,
+potestas,servitus,5,5,1,"XIX, 15"
+potestas,libertas,5,0,0,
+potestas,subdo,5,11,1,"XIX, 15"
+potestas,servitium,5,0,0,
+potestas,administratio,5,1,0,
+principatus,impero,1,13,0,
+principatus,dominor,1,6,1,"XIX, 15"
+principatus,rego,1,4,0,
+principatus,regno,1,1,0,
+principatus,gubernatio,1,0,0,
+principatus,auctoritas,1,1,0,
+principatus,servio,1,11,1,"XIX, 15"
+principatus,oboedio,1,7,0,
+principatus,obtempero,1,5,0,
+principatus,consulo,1,3,0,
+principatus,servitus,1,5,1,"XIX, 15"
+principatus,libertas,1,0,0,
+principatus,subdo,1,11,1,"XIX, 15"
+principatus,servitium,1,0,0,
+principatus,administratio,1,1,0,
+impero,dominor,13,6,4,"XIX, 14 | XIX, 16 | XIX, 21, 2 | XIX, 27"
+impero,rego,13,4,1,"XIX, 16"
+impero,regno,13,1,1,"XIX, 27"
+impero,gubernatio,13,0,0,
+impero,auctoritas,13,1,0,
+impero,servio,13,11,7,"XIX, 12, 1 | XIX, 14 | XIX, 16 | XIX, 17 | XIX, 21, 2 | XIX, 25 | XIX, 26"
+impero,oboedio,13,7,7,"XIX, 13, 1 | XIX, 14 | XIX, 16 | XIX, 17 | XIX, 23, 5 | XIX, 24 | XIX, 27"
+impero,obtempero,13,5,4,"XIX, 12, 1 | XIX, 12, 2 | XIX, 14 | XIX, 17"
+impero,consulo,13,3,3,"XIX, 12, 2 | XIX, 14 | XIX, 16"
+impero,servitus,13,5,3,"XIX, 12, 1 | XIX, 17 | XIX, 21, 2"
+impero,libertas,13,0,0,
+impero,subdo,13,11,4,"XIX, 14 | XIX, 17 | XIX, 21, 2 | XIX, 27"
+impero,servitium,13,0,0,
+impero,administratio,13,1,0,
+dominor,rego,6,4,1,"XIX, 16"
+dominor,regno,6,1,1,"XIX, 27"
+dominor,gubernatio,6,0,0,
+dominor,auctoritas,6,1,0,
+dominor,servio,6,11,5,"XIX, 14 | XIX, 15 | XIX, 16 | XIX, 21, 1 | XIX, 21, 2"
+dominor,oboedio,6,7,3,"XIX, 14 | XIX, 16 | XIX, 27"
+dominor,obtempero,6,5,1,"XIX, 14"
+dominor,consulo,6,3,2,"XIX, 14 | XIX, 16"
+dominor,servitus,6,5,2,"XIX, 15 | XIX, 21, 2"
+dominor,libertas,6,0,0,
+dominor,subdo,6,11,5,"XIX, 14 | XIX, 15 | XIX, 21, 1 | XIX, 21, 2 | XIX, 27"
+dominor,servitium,6,0,0,
+dominor,administratio,6,1,0,
+rego,regno,4,1,0,
+rego,gubernatio,4,0,0,
+rego,auctoritas,4,1,0,
+rego,servio,4,11,2,"XIX, 1, 2 | XIX, 16"
+rego,oboedio,4,7,1,"XIX, 16"
+rego,obtempero,4,5,0,
+rego,consulo,4,3,1,"XIX, 16"
+rego,servitus,4,5,0,
+rego,libertas,4,0,0,
+rego,subdo,4,11,2,"XIX, 1, 2 | XIX, 19"
+rego,servitium,4,0,0,
+rego,administratio,4,1,1,"XIX, 1, 2"
+regno,gubernatio,1,0,0,
+regno,auctoritas,1,1,0,
+regno,servio,1,11,0,
+regno,oboedio,1,7,1,"XIX, 27"
+regno,obtempero,1,5,0,
+regno,consulo,1,3,0,
+regno,servitus,1,5,0,
+regno,libertas,1,0,0,
+regno,subdo,1,11,1,"XIX, 27"
+regno,servitium,1,0,0,
+regno,administratio,1,1,0,
+gubernatio,auctoritas,0,1,0,
+gubernatio,servio,0,11,0,
+gubernatio,oboedio,0,7,0,
+gubernatio,obtempero,0,5,0,
+gubernatio,consulo,0,3,0,
+gubernatio,servitus,0,5,0,
+gubernatio,libertas,0,0,0,
+gubernatio,subdo,0,11,0,
+gubernatio,servitium,0,0,0,
+gubernatio,administratio,0,1,0,
+auctoritas,servio,1,11,0,
+auctoritas,oboedio,1,7,0,
+auctoritas,obtempero,1,5,0,
+auctoritas,consulo,1,3,0,
+auctoritas,servitus,1,5,0,
+auctoritas,libertas,1,0,0,
+auctoritas,subdo,1,11,0,
+auctoritas,servitium,1,0,0,
+auctoritas,administratio,1,1,0,
+servio,oboedio,11,7,3,"XIX, 14 | XIX, 16 | XIX, 17"
+servio,obtempero,11,5,3,"XIX, 12, 1 | XIX, 14 | XIX, 17"
+servio,consulo,11,3,2,"XIX, 14 | XIX, 16"
+servio,servitus,11,5,4,"XIX, 12, 1 | XIX, 15 | XIX, 17 | XIX, 21, 2"
+servio,libertas,11,0,0,
+servio,subdo,11,11,6,"XIX, 1, 2 | XIX, 14 | XIX, 15 | XIX, 17 | XIX, 21, 1 | XIX, 21, 2"
+servio,servitium,11,0,0,
+servio,administratio,11,1,1,"XIX, 1, 2"
+oboedio,obtempero,7,5,2,"XIX, 14 | XIX, 17"
+oboedio,consulo,7,3,2,"XIX, 14 | XIX, 16"
+oboedio,servitus,7,5,1,"XIX, 17"
+oboedio,libertas,7,0,0,
+oboedio,subdo,7,11,3,"XIX, 14 | XIX, 17 | XIX, 27"
+oboedio,servitium,7,0,0,
+oboedio,administratio,7,1,0,
+obtempero,consulo,5,3,2,"XIX, 12, 2 | XIX, 14"
+obtempero,servitus,5,5,2,"XIX, 12, 1 | XIX, 17"
+obtempero,libertas,5,0,0,
+obtempero,subdo,5,11,2,"XIX, 14 | XIX, 17"
+obtempero,servitium,5,0,0,
+obtempero,administratio,5,1,0,
+consulo,servitus,3,5,0,
+consulo,libertas,3,0,0,
+consulo,subdo,3,11,1,"XIX, 14"
+consulo,servitium,3,0,0,
+consulo,administratio,3,1,0,
+servitus,libertas,5,0,0,
+servitus,subdo,5,11,3,"XIX, 15 | XIX, 17 | XIX, 21, 2"
+servitus,servitium,5,0,0,
+servitus,administratio,5,1,0,
+libertas,subdo,0,11,0,
+libertas,servitium,0,0,0,
+libertas,administratio,0,1,0,
+subdo,servitium,11,0,0,
+subdo,administratio,11,1,1,"XIX, 1, 2"
+servitium,administratio,0,1,0,

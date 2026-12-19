@@ -3,10 +3,10 @@
 from pathlib import Path
 import argparse, csv, re, hashlib, json
 from collections import Counter, defaultdict
+from itertools import combinations
 
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / "contexts/latin"
-LEMMAS = "impero oboedio obtempero servio consulo servitus servitium imperium libertas dominatio dominor potestas principatus regnum regno rego auctoritas gubernatio subdo administratio".split()
 RX = re.compile(
     r"^(?:administratio|imper|obtemper|obo?edi|obædi|obae?di|serv|seru|consul|liber|auctor|gubern|principa|potesta|domina|dominor|reg|rex|rect|subd|sudd)",
     re.I,
@@ -16,6 +16,10 @@ RX = re.compile(
 def read(p):
     with open(p, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
+
+
+LEXICON = read(ROOT / "inputs/lexicon.csv")
+LEMMAS = list(dict.fromkeys(r["lemma"] for r in LEXICON))
 
 
 def save(p, rows):
@@ -35,7 +39,9 @@ def run(tokens=None, segments=None, regenerate=False):
     seen = {}
     for row in candidates + rejected:
         loc, pos = row["locus"], int(row["position"])
-        assert 1 <= pos <= lens[loc] and (loc, pos) not in seen and RX.match(row["form"])
+        assert (
+            1 <= pos <= lens[loc] and (loc, pos) not in seen and RX.match(row["form"])
+        )
         seen[loc, pos] = row["form"]
     assert all(r["lemma"] in LEMMAS for r in candidates)
     assert not set(r["lemma"] for r in rejected) & set(LEMMAS)
@@ -53,37 +59,27 @@ def run(tokens=None, segments=None, regenerate=False):
         assert len(data) == 43 and seen == rebuilt
         print("Формы и позиции сверены с предоставленными разделами XIX книги.")
     counts = {
-        c: Counter(r["lemma"] for r in candidates if int(r["chapter"]) == c) for c in range(1, 29)
+        c: Counter(r["lemma"] for r in candidates if int(r["chapter"]) == c)
+        for c in range(1, 29)
     }
     counts["all"] = sum(counts.values(), Counter())
-    assert [counts["all"][w] for w in LEMMAS] == [
-        36,
-        12,
-        6,
-        25,
-        10,
-        10,
-        0,
-        4,
-        0,
-        1,
-        9,
-        5,
-        1,
-        1,
-        1,
-        4,
-        1,
-        0,
-        20,
-        1,
-    ]
+    assert sum(counts["all"].values()) == 147 and len(LEMMAS) == 20
+    assert {w: counts["all"][w] for w in LEMMAS if not counts["all"][w]} == {
+        "gubernatio": 0,
+        "libertas": 0,
+        "servitium": 0,
+    }
     assert [
-        (r["locus"], r["form"], r["position"]) for r in candidates if r["lemma"] == "administratio"
+        (r["locus"], r["form"], r["position"])
+        for r in candidates
+        if r["lemma"] == "administratio"
     ] == [("XIX, 1, 2", "administratione", "558")]
     assert seen["XIX, 1, 2", 560] == "regendisque"
     assert [counts[n]["consulo"] for n in [12, 14, 16]] == [1, 6, 3]
-    rows = [dict(chapter=str(c), **{w: str(v[w]) for w in LEMMAS}) for c, v in counts.items()]
+    rows = [
+        dict(chapter=str(c), **{w: str(v[w]) for w in LEMMAS})
+        for c, v in counts.items()
+    ]
     if regenerate:
         save(P / "xix_counts.csv", rows)
     assert rows == read(P / "xix_counts.csv")
@@ -100,7 +96,9 @@ def run(tokens=None, segments=None, regenerate=False):
             for t in csv.DictReader(f):
                 source[t["Forkortelse"].strip()][t["tokens"]] += int(t["counts"])
         assert {
-            k for k, t in source.items() if k.startswith(("s. ", "ep. ")) and t["obtemperaris"] >= 2
+            k
+            for k, t in source.items()
+            if k.startswith(("s. ", "ep. ")) and t["obtemperaris"] >= 2
         } == {r["source_key"] for r in audit if r["selection"] != "контроль"}
     for work in audit:
         label = work["source_key"]
@@ -120,42 +118,37 @@ def run(tokens=None, segments=None, regenerate=False):
     assert len(cards) == len({r["id"] for r in cards}) == 56 and all(
         r["url"].startswith("https://") and all(r.values()) for r in cards
     )
-    paths = ROOT / "tables"
-    meta = next(r for r in read(paths / "summary.csv") if r["case"] == "main_N15_t043")
-    assert (meta["nodes"], meta["edges"], meta["threshold"]) == ("178", "1216", "0.43")
-    keys = "impero oboedio obtempero servio seruio consulo gubernatio auctoritas rego administratio".split()
-    membership = {
-        r["word"]: r for r in read(paths / "membership.csv") if r["case"] == "main_N15_t043"
-    }
+    # Считаем разделы XIX книги по леммам, независимо от орфографии ключей модели.
+    locations = {w: {r["locus"] for r in candidates if r["lemma"] == w} for w in LEMMAS}
     pairs = []
-    for r in read(paths / "pair_comparison.csv"):
-        a, b = r["a"], r["b"]
-        if a not in keys or b not in keys:
-            continue
-        total = sum(membership[a][f"s{i:02}"] == membership[b][f"s{i:02}"] for i in range(50))
-        assert total == int(r["main_N15_t043"])
+    for a, b in combinations(LEMMAS, 2):
+        together = locations[a] & locations[b]
         pairs.append(
             dict(
                 a=a,
                 b=b,
-                cosine=r["cosine"],
-                rank_b_in_a=r["rank_b_in_a"],
-                rank_a_in_b=r["rank_a_in_b"],
-                same_group_out_of_50=str(total),
+                sections_a=str(len(locations[a])),
+                sections_b=str(len(locations[b])),
+                both=str(len(together)),
+                loci=" | ".join(x for x in lens if x in together),
             )
         )
-    assert len(pairs) == 45
+    assert len(pairs) == 190
     if regenerate:
         save(P / "pairs.csv", pairs)
     assert pairs == read(P / "pairs.csv")
     print(
-        "Проверены 28 глав, 147 отобранных форм, 63 исключения, 56 карточек, 45 пар main_N15_t043."
+        "Книга XIX. Проверены 28 глав, 147 форм, 63 исключения, 56 карточек и 190 пар лемм."
     )
 
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("--tokens", help="Путь к исходной таблице token_table.csv")
-    a.add_argument("--segments", help="Нормализованный текст XIX книги в JSON по разделам")
-    a.add_argument("--regenerate", action="store_true", help="Обновить xix_counts.csv и pairs.csv")
+    a.add_argument(
+        "--segments", help="Нормализованный текст XIX книги в JSON по разделам"
+    )
+    a.add_argument(
+        "--regenerate", action="store_true", help="Обновить xix_counts.csv и pairs.csv"
+    )
     run(**vars(a.parse_args()))

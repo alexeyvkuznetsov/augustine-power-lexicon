@@ -3,39 +3,78 @@
 from hashlib import sha256
 from pathlib import Path
 import io
+import os
+from tempfile import NamedTemporaryFile
+from urllib.request import urlopen
 import pickle
 import numpy as np
 
-HASH = {"word2vec.model": "a3a336148d8dbfa53778c3ea911aa285797b7e3902acba35edde98bedf6ea105"}
+HASH = {
+    "word2vec.model": "a3a336148d8dbfa53778c3ea911aa285797b7e3902acba35edde98bedf6ea105"
+}
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = ROOT / "models/word2vec.model"
 COMMIT = "a69268c6aaa0e6bf29557959432f8a592e4aa8c3"
 URL = f"https://raw.githubusercontent.com/eehvrangbaek/aug_will_love/{COMMIT}/dat/word2vec.model"
 
 
-def load(path=None):
-    """Файл с неверной суммой не открывается и не перезаписывается."""
-    import os
-    from urllib.request import urlopen
-
-    chosen = path or os.environ.get("AUGUSTINE_MODEL")
-    target = Path(chosen).expanduser() if chosen else MODEL
-    if not chosen and not target.exists():
-        target.parent.mkdir(exist_ok=True, parents=True)
-        with urlopen(URL, timeout=60) as response:
-            data = response.read()
-        if sha256(data).hexdigest() != HASH[MODEL.name]:
-            raise ValueError("Получена иная версия модели. Загрузка отменена.")
-        with target.open("xb") as stream:
-            stream.write(data)
-    return Neighbors(*model(target))
-
-
 def verified(path, name):
     raw = Path(path).read_bytes()
     if sha256(raw).hexdigest() != HASH[name]:
-        raise ValueError("Контрольная сумма не совпала для " + name)
+        raise ValueError(
+            f"Контрольная сумма {path} не совпала. Проверьте версию модели. "
+            "Существующий файл оставлен без изменений."
+        )
     return raw
+
+
+def ensure_model(path=None):
+    """Сначала ищем файл на диске. Явно заданный путь предназначен только для чтения."""
+    chosen = path or os.environ.get("AUGUSTINE_MODEL")
+    target = Path(chosen).expanduser() if chosen else MODEL
+    if target.is_file():
+        return target
+    if chosen:
+        raise FileNotFoundError(f"Модель не найдена по заданному пути {target}")
+    if target.exists() or target.is_symlink():
+        raise FileExistsError(
+            f"Путь к модели {target} занят. Проверьте содержимое папки."
+        )
+    target.parent.mkdir(exist_ok=True, parents=True)
+    print(
+        "Первый запуск. Загружаем models/word2vec.model из репозитория разработчиков.",
+        flush=True,
+    )
+    try:
+        with urlopen(URL, timeout=60) as response:
+            data = response.read()
+    except OSError as exc:
+        raise RuntimeError(
+            f"Не удалось загрузить модель. Проверьте подключение или поместите файл в {target}."
+        ) from exc
+    if sha256(data).hexdigest() != HASH[MODEL.name]:
+        raise ValueError("Получена иная версия модели. Файл не сохранён.")
+    # Закрываем временный файл перед переименованием, в том числе в Windows.
+    with NamedTemporaryFile(dir=target.parent, suffix=".part", delete=False) as stream:
+        temp = Path(stream.name)
+    try:
+        temp.write_bytes(data)
+        try:
+            if os.name == "nt":
+                temp.rename(target)
+            else:
+                os.link(temp, target)
+        except FileExistsError:
+            # Параллельный запуск успел записать файл. Его проверит model().
+            pass
+    finally:
+        temp.unlink(missing_ok=True)
+    return target
+
+
+def load(path=None):
+    """Чтение каждой локальной копии начинается со сверки SHA-256."""
+    return Neighbors(*model(ensure_model(path)))
 
 
 # %% Извлечение векторов из опубликованного файла Gensim 3
@@ -70,7 +109,9 @@ def model(path):
     counts = {s: int(w.vocab[s].count) for s in vocab}
     assert all(w.vocab[s].index == i for i, s in enumerate(vocab))
     x = w.vectors.astype(np.float64)
-    assert x.shape == (9563, 50) and len(counts) == len(x) and min(counts.values()) == 10
+    assert (
+        x.shape == (9563, 50) and len(counts) == len(x) and min(counts.values()) == 10
+    )
     assert np.isfinite(x).all() and np.all(np.linalg.norm(x, axis=1) > 0)
     return vocab, counts, x / np.linalg.norm(x, axis=1, keepdims=True)
 

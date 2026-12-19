@@ -381,7 +381,6 @@ def detail(graph, membership, anchor, community=None):
 
 
 def groups(net):
-    graph = net.nx_graph()
     for c in sorted(set(net.med.values())):
         # Сохраняем порядок вершин исходного графа независимо от хеширования строк.
         sub = nx.Graph()
