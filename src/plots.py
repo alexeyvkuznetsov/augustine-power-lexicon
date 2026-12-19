@@ -70,7 +70,9 @@ def size(graph, inner=False):
         else ("ребро", "ребра", "рёбер")
     )
     return (
-        phrase(len(graph), ("узел", "узла", "узлов")) + " · " + phrase(graph.number_of_edges(), edges)
+        phrase(len(graph), ("узел", "узла", "узлов"))
+        + " · "
+        + phrase(graph.number_of_edges(), edges)
     )
 
 
@@ -347,7 +349,9 @@ def detail(graph, membership, anchor, community=None):
             size_text = COMMUNITY_FONT["target" if target else "other"]
             big = bold = target
         markers.append(radius)
-        labels[w] = draw_label(ax, pos[w], w.upper() if big else w, size_text, bold, 3 if bold else 2)
+        labels[w] = draw_label(
+            ax, pos[w], w.upper() if big else w, size_text, bold, 3 if bold else 2
+        )
     finish_network(ax, title + "\n" + size(graph, not local))
     ax.update_datalim(np.array(list(pos.values())))
     space_labels(ax, pos, labels, markers)
@@ -379,7 +383,12 @@ def detail(graph, membership, anchor, community=None):
 def groups(net):
     graph = net.nx_graph()
     for c in sorted(set(net.med.values())):
-        sub = graph.subgraph([w for w in graph if net.med[w] == c]).copy()
+        # Сохраняем порядок вершин исходного графа независимо от хеширования строк.
+        sub = nx.Graph()
+        sub.add_nodes_from(w for w in net.words if net.med[w] == c)
+        sub.add_weighted_edges_from(
+            (a, b, v) for (a, b), v in net.links.items() if a in sub and b in sub
+        )
         anchor = next(
             (t for t in TARGET_TERMS if t in sub), max(sub.degree, key=lambda item: item[1])[0]
         )
@@ -403,7 +412,9 @@ def distribution(stats, hist):
     ax.axvline(
         p95, color="#2a9d8f", linewidth=2, linestyle="--", label=f"95-й перцентиль = {p95:.3f}"
     )
-    ax.axvline(p99, color="#e63946", linewidth=2, linestyle=":", label=f"99-й перцентиль = {p99:.3f}")
+    ax.axvline(
+        p99, color="#e63946", linewidth=2, linestyle=":", label=f"99-й перцентиль = {p99:.3f}"
+    )
     ax.set_xlabel("Косинусное сходство")
     ax.set_ylabel("Плотность")
     ax.set_title("Распределение косинусного сходства\nвсех пар ключей модели Августина", pad=15)
@@ -446,7 +457,9 @@ def threshold(net, stats):
         linewidth=3,
         label="Доля узлов в крупнейшей компоненте",
     )
-    ax1.axvline(THRESHOLD, color="#e63946", linewidth=2.8, label=f"Выбранный порог = {THRESHOLD:.2f}")
+    ax1.axvline(
+        THRESHOLD, color="#e63946", linewidth=2.8, label=f"Выбранный порог = {THRESHOLD:.2f}"
+    )
     ax1.axvline(
         p99, color="#6a4c93", linestyle=":", linewidth=2.0, label=f"99-й перцентиль = {p99:.3f}"
     )
@@ -468,7 +481,9 @@ def similarity(matrix, net, stats):
     mean_sim = stats["mean"]
     order = matrix.index
     membership = net.med
-    boundaries = [i for i in range(1, len(order)) if membership[order[i]] != membership[order[i - 1]]]
+    boundaries = [
+        i for i in range(1, len(order)) if membership[order[i]] != membership[order[i - 1]]
+    ]
     fig, ax = plt.subplots(figsize=(14, 12))
     sns.heatmap(
         matrix,

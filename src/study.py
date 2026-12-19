@@ -56,7 +56,9 @@ def background(nn):
     )
     save([result], "cosine_background")
     heights, bounds = np.histogram(values, bins=300, density=True)
-    return result, save(dict(left=bounds[:-1], right=bounds[1:], density=heights), "cosine_histogram")
+    return result, save(
+        dict(left=bounds[:-1], right=bounds[1:], density=heights), "cosine_histogram"
+    )
 
 
 def neighbours(nn):
@@ -78,7 +80,11 @@ def neighbours(nn):
 
 def similarity(nn, a, b):
     return dict(
-        a=a, b=b, cosine=round(nn.sim(a, b), 9), rank_b_in_a=nn.rank(a, b), rank_a_in_b=nn.rank(b, a)
+        a=a,
+        b=b,
+        cosine=round(nn.sim(a, b), 9),
+        rank_b_in_a=nn.rank(a, b),
+        rank_a_in_b=nn.rank(b, a),
     )
 
 
@@ -191,7 +197,9 @@ class Network:
             )
             data["membership"].append(
                 dict(
-                    case=self.case, word=w, **{f"s{j:02}": v for j, v in enumerate(self.labels[:, i])}
+                    case=self.case,
+                    word=w,
+                    **{f"s{j:02}": v for j, v in enumerate(self.labels[:, i])},
                 )
             )
         for (a, b), v in self.links.items():
@@ -222,16 +230,27 @@ class Network:
                 )
 
 
-def build(nn, n=N, scope="main", rule="auto", reference=None, change="", design="standard"):
+def build(
+    nn,
+    n=N,
+    scope="main",
+    rule="auto",
+    reference=None,
+    change="",
+    design="standard",
+    omit_seed=None,
+    drop_nodes=(),
+):
     """Подбор связей и повторная оптимизация. Правила t43 и knn10 фиксируют параметр."""
-    terms = [w for w in (MAIN if scope == "main" else CONTROL) if w != change]
+    terms = [w for w in (MAIN if scope == "main" else CONTROL) if w not in (change, omit_seed)]
+    # omit_seed убирает исходный ключ из словника, но оставляет среди допустимых соседей.
     blocked = (
         [change]
         if change in ("servio", "seruio")
         else (["obtemperaris"] if change == "exclude_obtemperaris" else [])
     )
     words, g, t, k, scan = graph_for(
-        nn, terms, n, rule, blocked, len(reference.links) if reference else None
+        nn, terms, n, rule, blocked, len(reference.links) if reference else None, drop_nodes
     )
     if change.startswith("trim_") or change in ("rare", "rare_except_innato"):
         # Удаление вершин из уже готового графа, без пополнения списков.
@@ -304,7 +323,9 @@ def local_graphs(nn, net):
                 if c not in graph:
                     graph.add_node(c, level=2)
                 graph.add_edge(b, c, weight=nn.sim(b, c), relation="second")
-                rows["choices"].append(dict(center=a, first=b, second=c, rank_in_first=nn.rank(b, c)))
+                rows["choices"].append(
+                    dict(center=a, first=b, second=c, rank_in_first=nn.rank(b, c))
+                )
         for w in graph:
             rows["nodes"].append(
                 dict(center=a, word=w, level=graph.nodes[w]["level"], main_group=net.med.get(w, ""))
@@ -359,7 +380,15 @@ def filter_tests(nn, t, k):
 
 
 def diagnostic(nn):
-    """Дополнительные проверки, унаследованные от рабочего дашборда."""
+    """В том числе прежние k и соседние значения. Не повторяем стандартные графы."""
+    for scope, n, k in [
+        ("main", 10, 5),
+        ("main", 20, 12),
+        ("control", 10, 5),
+        ("control", 15, 8),
+        ("control", 20, 12),
+    ]:
+        yield build(nn, n, scope, f"knn{k}", design="previous_parameter")
     for n, rule, change in [
         (10, "t43", ""),
         (20, "t43", ""),
@@ -369,7 +398,11 @@ def diagnostic(nn):
         (15, "knn9", ""),
         (15, "knn11", ""),
         (10, "knn4", ""),
-        (10, "knn6", ""),
+        (15, "knn7", ""),
+        (15, "knn12", ""),
+        (15, "knn13", ""),
+        (10, "knn6", "trim_obtemperaris"),
+        (10, "knn6", "exclude_obtemperaris"),
         (10, "knn5", "trim_obtemperaris"),
         (10, "knn5", "exclude_obtemperaris"),
         (15, "t43", "trim_innato"),

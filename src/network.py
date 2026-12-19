@@ -7,8 +7,11 @@ import leidenalg as la
 from .settings import GRID, REPEATS, ITERATIONS
 
 
-def graph_for(nn, terms, n, rule, drop, reference_edges):
+def graph_for(nn, terms, n, rule, drop, reference_edges, drop_nodes=()):
     words = nn.nodes(terms, n, drop)
+    if drop_nodes:
+        assert set(drop_nodes) <= set(words) - set(terms)
+        words = sorted(set(words) - set(drop_nodes))
     x = nn.x[[nn.idx[w] for w in words]]
     sim = x @ x.T
     np.fill_diagonal(sim, -np.inf)
@@ -94,7 +97,9 @@ def series(words, g, terms):
     votes = pairs.sum(axis=0)
     distances = np.where(pairs, REPEATS - votes, votes).mean(axis=1) / REPEATS
     median = np.median(qs)
-    best = min(range(REPEATS), key=lambda s: (round(float(distances[s]), 12), abs(qs[s] - median), s))
+    best = min(
+        range(REPEATS), key=lambda s: (round(float(distances[s]), 12), abs(qs[s] - median), s)
+    )
     counts = np.full((len(words), len(words)), REPEATS, dtype=int)
     counts[i, j] = counts[j, i] = votes
     return labels, qs, distances, best, counts

@@ -1,0 +1,5 @@
+﻿version,case,rego_gubernatio,rego_impero,rego_subdo,rego_dominor,administratio_gubernatio,impero_consulo,obedience
+before,main_N15_t043,500,0,0,0,500,0,494
+before,main_N15_knn10,480,5,20,20,500,0,498
+after,main_N15_t043,500,0,0,0,500,0,499
+after,main_N15_knn10,7,474,493,492,500,0,499

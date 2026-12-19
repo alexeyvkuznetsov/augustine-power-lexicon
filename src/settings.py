@@ -17,9 +17,11 @@ LOCAL = (6, 4)
 SEED = 42  # только для рисунков
 TABLES = ROOT / "tables"
 FIGURES = ROOT / "figures"
-assert len(MAIN) == len(set(MAIN)) == 20 and len(set(LEMMA.values())) == 19 and len(CONTROL) == 11
+assert len(MAIN) == len(set(MAIN)) == 21 and len(set(LEMMA.values())) == 20 and len(CONTROL) == 12
+assert "administratio" in CONTROL
 
 BLOCKS = {
+    "governance": "administratio gubernatio rego",
     "obedience": "impero servio seruio oboedio obtempero",
     "with_seruitus": "impero servio seruio oboedio obtempero seruitus",
     "with_subdo": "impero servio seruio oboedio obtempero seruitus subdo",
@@ -33,7 +35,9 @@ LOOKUP = {
     "imperium": "dominatio seruitium regnum",
     "seruitus": "libertas dominatio",
     "regnum": "regno rego",
-    "gubernatio": "administratio rego",
+    "gubernatio": "administratio rego providentia",
+    "administratio": "administro rego providentia imperium impero consulo",
+    "rego": "administro subdo dominor impero guberno",
     "potestas": "principatus auctoritas",
     "dominor": "dominatio",
 }

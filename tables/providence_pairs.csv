@@ -1,0 +1,16 @@
+﻿a,b,cosine,rank_b_in_a,rank_a_in_b,main_N10_t048,main_N15_t043,main_N20_t042,main_N10_knn6,main_N15_knn10,main_N20_knn13
+administratio,gubernatio,0.777126976,2,1,50,50,50,50,50,50
+administratio,rego,0.591032001,15,6,50,50,50,4,0,25
+administratio,administro,0.797741481,1,1,50,50,50,50,50,50
+administratio,guberno,0.52741997,42,16,50,50,50,50,50,50
+administratio,providentia,0.578689649,19,4,50,50,50,50,50,50
+gubernatio,rego,0.52659846,15,23,50,50,50,4,0,25
+gubernatio,administro,0.701519545,3,6,50,50,50,50,50,50
+gubernatio,guberno,0.577317737,8,8,50,50,50,50,50,50
+gubernatio,providentia,0.759611925,2,1,50,50,50,50,50,50
+rego,administro,0.771872558,1,2,50,50,50,4,0,25
+rego,guberno,0.725125348,3,2,50,50,50,4,0,25
+rego,providentia,0.379515154,137,199,50,50,50,4,0,25
+administro,guberno,0.726432753,4,1,50,50,50,50,50,50
+administro,providentia,0.549483747,33,18,50,50,50,50,50,50
+guberno,providentia,0.273983479,506,705,50,50,50,50,50,50

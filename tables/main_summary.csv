@@ -1,2 +1,2 @@
 ﻿case,scope,N,method,threshold,k,remove,design,lemmas,targets,nodes,edges,common_with_threshold,density,components,largest,outside_largest,groups,seed,Q,distance,medoid_repeats,partitions
-main_N15_t043,main,15,threshold,0.43,,,standard,19,20,171,1122,1122,0.07719298245614035,1,171,,7,8,0.5233181780994113,0.03492672858617131,1,36
+main_N15_t043,main,15,threshold,0.43,,,standard,20,21,178,1216,1216,0.07719164603567574,1,178,,7,1,0.5427661539870179,0.03505364057639815,10,30

@@ -7,9 +7,9 @@ PRIMARY = [
     "main_N10_t048",
     "main_N15_t043",
     "main_N20_t042",
-    "main_N10_knn5",
+    "main_N10_knn6",
     "main_N15_knn10",
-    "main_N20_knn12",
+    "main_N20_knn13",
 ]
 
 
@@ -46,7 +46,8 @@ ANCHORS = {
     "impero": (813, 472),
     "dominor": (684, 329),
     "rego": (1006, 269),
-    "gubernatio": (1173, 194),
+    "gubernatio": (1170, 159),
+    "administratio": (1090, 211),
     "auctoritas": (176, 681),
     "servio": (709, 571),
     "seruio": (840, 601),
@@ -91,7 +92,9 @@ def positions(nodes, edges):
         # Зоны для подписи и точки каждой цели.
         for w, xy in ANCHORS.items():
             offset = p - np.array(xy)
-            r = np.sqrt((offset[:, 0] / (max(54, len(w) * 6.5 + 30))) ** 2 + (offset[:, 1] / 41) ** 2)
+            r = np.sqrt(
+                (offset[:, 0] / (max(54, len(w) * 6.5 + 30))) ** 2 + (offset[:, 1] / 41) ** 2
+            )
             drift += offset * np.maximum(0, 1.22 - r[:, None]) * 80
         limit = 9 * (1 - step / 540) + 0.01
         drift[fixed] = 0
@@ -122,7 +125,11 @@ HIGHLIGHTS = [
     ("seruitus", "seruitium"),
     ("seruitus", "libertas"),
     ("libertas", "seruitium"),
+    ("gubernatio", "administratio"),
+    ("rego", "administratio"),
     ("rego", "gubernatio"),
+    ("impero", "rego"),
+    ("rego", "subdo"),
     ("potestas", "principatus"),
 ]
 
@@ -130,16 +137,23 @@ HIGHLIGHTS = [
 def chart(pairs, out):
     frame = pairs.set_index(["a", "b"])
     mat = frame.loc[HIGHLIGHTS, PRIMARY].to_numpy(dtype=int)
-    fig, ax = plt.subplots(figsize=(11.6, 8.65))
-    fig.subplots_adjust(left=0.27, right=0.985, top=0.886, bottom=0.02)
+    fig, ax = plt.subplots(figsize=(12.2, 10.1))
+    fig.subplots_adjust(left=0.32, right=0.985, top=0.886, bottom=0.02)
     cmap = LinearSegmentedColormap.from_list("sea", ["#edf3f6", "#b8ddd8", "#43918f", "#00464b"])
     ax.imshow(mat, vmin=0, vmax=50, cmap=cmap, aspect="auto")
     ax.set_xticks(
-        range(6), ["N = 10", "N = 15", "N = 20", "N = 10", "N = 15", "N = 20"], fontsize=12, color=INK
+        range(6),
+        ["N = 10", "N = 15", "N = 20", "N = 10", "N = 15", "N = 20"],
+        fontsize=12,
+        color=INK,
     )
     ax.xaxis.tick_top()
     ax.set_yticks(
-        range(len(mat)), [" – ".join(k) for k in HIGHLIGHTS], fontsize=12.4, color=INK, style="italic"
+        range(len(mat)),
+        [" – ".join(k) for k in HIGHLIGHTS],
+        fontsize=12.4,
+        color=INK,
+        style="italic",
     )
     ax.tick_params(pad=9, length=0)
     for sp in ax.spines.values():
@@ -161,7 +175,7 @@ def chart(pairs, out):
         )
     for x, title, sub in [
         (0.25, "Порог сходства", "0,48                0,43                0,42"),
-        (0.75, "Ближайшие соседи", "k = 5               k = 10               k = 12"),
+        (0.75, "Ближайшие соседи", "k = 6               k = 10               k = 13"),
     ]:
         ax.text(
             x,
@@ -174,7 +188,7 @@ def chart(pairs, out):
             weight="bold",
             color="#005556",
         )
-    for j, cap in enumerate(["0,48", "0,43", "0,42", "k = 5", "k = 10", "k = 12"]):
+    for j, cap in enumerate(["0,48", "0,43", "0,42", "k = 6", "k = 10", "k = 13"]):
         ax.text(
             (j + 0.5) / 6,
             1.068,
@@ -191,16 +205,16 @@ def chart(pairs, out):
 def matrix(pairs, colors, case, out):
     words = sorted(FULL, key=lambda w: colors[w])
     pos = {w: i for i, w in enumerate(words)}
-    m = np.full((20, 20), np.nan)
+    m = np.full((len(words), len(words)), np.nan)
     for a, b, v in pairs[["a", "b", case]].itertuples(index=False, name=None):
         i, j = pos[a], pos[b]
         m[i, j] = m[j, i] = v
     fig, ax = plt.subplots(figsize=(11.3, 10.65))
-    fig.subplots_adjust(left=0.14, bottom=0.15, right=0.99, top=0.985)
+    fig.subplots_adjust(left=0.17, bottom=0.16, right=0.99, top=0.985)
     cmap = LinearSegmentedColormap.from_list("sea", ["#edf3f6", "#b8ddd8", "#43918f", "#00464b"])
     ax.imshow(m, vmin=0, vmax=50, cmap=cmap, aspect="auto")
     ax.set_xticks(
-        range(20),
+        range(len(words)),
         words,
         rotation=53,
         ha="right",
@@ -208,14 +222,14 @@ def matrix(pairs, colors, case, out):
         fontsize=11.2,
         style="italic",
     )
-    ax.set_yticks(range(20), words, fontsize=11.2, style="italic")
+    ax.set_yticks(range(len(words)), words, fontsize=11.2, style="italic")
     for ticks in [ax.get_xticklabels(), ax.get_yticklabels()]:
         for w, t in zip(words, ticks):
             t.set_color(PALETTE[colors[w]])
     ax.tick_params(length=0, pad=6)
     for sp in ax.spines.values():
         sp.set_visible(False)
-    for i in range(19):
+    for i in range(len(words) - 1):
         lw = 3 if colors[words[i]] != colors[words[i + 1]] else 1
         ax.axhline(i + 0.5, color="white", lw=lw)
         ax.axvline(i + 0.5, color="white", lw=lw)
@@ -254,7 +268,9 @@ def prepare(folder, out):
             )
             for w, (x, y) in pos.items()
         ]
-    ).to_csv(folder / "dashboard_layout.csv", index=False, encoding="utf-8-sig", lineterminator="\n")
+    ).to_csv(
+        folder / "dashboard_layout.csv", index=False, encoding="utf-8-sig", lineterminator="\n"
+    )
     with mpl.rc_context({"svg.hashsalt": "augustine", "font.family": "DejaVu Sans"}):
         chart(pairs, out)
         for case in PRIMARY:

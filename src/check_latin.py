@@ -6,9 +6,9 @@ from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parents[1]
 P = ROOT / "contexts/latin"
-LEMMAS = "impero oboedio obtempero servio consulo servitus servitium imperium libertas dominatio dominor potestas principatus regnum regno rego auctoritas gubernatio subdo".split()
+LEMMAS = "impero oboedio obtempero servio consulo servitus servitium imperium libertas dominatio dominor potestas principatus regnum regno rego auctoritas gubernatio subdo administratio".split()
 RX = re.compile(
-    r"^(?:imper|obtemper|obo?edi|obædi|obae?di|serv|seru|consul|liber|auctor|gubern|principa|potesta|domina|dominor|reg|rex|rect|subd|sudd)",
+    r"^(?:administratio|imper|obtemper|obo?edi|obædi|obae?di|serv|seru|consul|liber|auctor|gubern|principa|potesta|domina|dominor|reg|rex|rect|subd|sudd)",
     re.I,
 )
 
@@ -30,7 +30,7 @@ def run(tokens=None, segments=None, regenerate=False):
     candidates = read(P / "xix_occurrences.csv")
     rejected = read(P / "xix_excluded.csv")
     lens = {r["locus"]: int(r["words"]) for r in sections}
-    assert len(lens) == 43 and len(candidates) == 146 and len(rejected) == 63
+    assert len(lens) == 43 and len(candidates) == 147 and len(rejected) == 63
     assert {int(r["chapter"]) for r in sections} == set(range(1, 29))
     seen = {}
     for row in candidates + rejected:
@@ -76,7 +76,12 @@ def run(tokens=None, segments=None, regenerate=False):
         1,
         0,
         20,
+        1,
     ]
+    assert [
+        (r["locus"], r["form"], r["position"]) for r in candidates if r["lemma"] == "administratio"
+    ] == [("XIX, 1, 2", "administratione", "558")]
+    assert seen["XIX, 1, 2", 560] == "regendisque"
     assert [counts[n]["consulo"] for n in [12, 14, 16]] == [1, 6, 3]
     rows = [dict(chapter=str(c), **{w: str(v[w]) for w in LEMMAS}) for c, v in counts.items()]
     if regenerate:
@@ -112,13 +117,13 @@ def run(tokens=None, segments=None, regenerate=False):
     if tokens:
         print("Проверены отбор шести текстов и данные семи рубрик token_table.csv.")
     cards = read(P / "passages.csv")
-    assert len(cards) == len({r["id"] for r in cards}) == 55 and all(
+    assert len(cards) == len({r["id"] for r in cards}) == 56 and all(
         r["url"].startswith("https://") and all(r.values()) for r in cards
     )
     paths = ROOT / "tables"
     meta = next(r for r in read(paths / "summary.csv") if r["case"] == "main_N15_t043")
-    assert (meta["nodes"], meta["edges"], meta["threshold"]) == ("171", "1122", "0.43")
-    keys = "impero oboedio obtempero servio seruio consulo gubernatio auctoritas".split()
+    assert (meta["nodes"], meta["edges"], meta["threshold"]) == ("178", "1216", "0.43")
+    keys = "impero oboedio obtempero servio seruio consulo gubernatio auctoritas rego administratio".split()
     membership = {
         r["word"]: r for r in read(paths / "membership.csv") if r["case"] == "main_N15_t043"
     }
@@ -139,11 +144,13 @@ def run(tokens=None, segments=None, regenerate=False):
                 same_group_out_of_50=str(total),
             )
         )
-    assert len(pairs) == 28
+    assert len(pairs) == 45
     if regenerate:
         save(P / "pairs.csv", pairs)
     assert pairs == read(P / "pairs.csv")
-    print("Проверены 28 глав, 146 отобранных форм, 63 исключения, 55 карточек, 28 пар main_N15_t043.")
+    print(
+        "Проверены 28 глав, 147 отобранных форм, 63 исключения, 56 карточек, 45 пар main_N15_t043."
+    )
 
 
 if __name__ == "__main__":

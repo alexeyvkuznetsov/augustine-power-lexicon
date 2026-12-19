@@ -6,12 +6,12 @@ potestas,25,28,principatus euacuetur princeps diabolus permitto subdo,dominatio 
 principatus,23,28,potestas dominatio princeps caelestis subdo terrestris,imperium dominatio potestas dominor rego oboedio subdo,6
 impero,17,28,obtempero jubeo servio seruio imperium subdo,imperium dominatio dominor rego servio seruio oboedio obtempero subdo seruitium,2
 dominor,22,27,subdo dominatio subjugo rego servio regno,imperium dominatio impero rego regno servio seruio oboedio obtempero subdo,2
-rego,22,27,administro subdo guberno dominor obtempero administratio,dominatio impero dominor gubernatio servio seruio oboedio obtempero subdo,4
+rego,22,27,administro subdo guberno dominor obtempero administratio,dominatio impero dominor gubernatio servio seruio oboedio obtempero subdo administratio,2
 regno,19,27,dominor Sicyonii Laurens Argivus Archelaus Assyrius,dominatio dominor rego subdo,8
-gubernatio,18,28,administratio providentia administro provideo dispositio ordinatio,rego,6
+gubernatio,18,28,administratio providentia administro provideo dispositio ordinatio,rego administratio,2
 auctoritas,24,29,saluberrima canon eloquiorum canonicaris antiquitas testificatio,,11
 servio,15,26,seruio oboedio dominor subdo impero obtempero,imperium dominatio impero dominor rego seruio oboedio obtempero subdo,0
-seruio,18,26,servio subdo impero dominor rego subiectum,imperium dominatio impero dominor rego servio oboedio obtempero subdo,3
+seruio,18,26,servio subdo impero dominor rego subiectum,imperium dominatio impero dominor rego servio oboedio obtempero subdo,2
 oboedio,19,28,subdo servio oboedientia obtempero oboedienter seruio,dominatio impero dominor rego servio seruio obtempero subdo,6
 obtempero,26,28,impero jubeo obtemperaris rego subdo nutus,imperium dominatio impero dominor rego servio seruio oboedio subdo,9
 consulo,31,30,expedio neglego praepono utilitas inquiro flagito,,20
@@ -19,3 +19,4 @@ seruitus,24,29,servio libertas seruio seruilis seruiendo abstineo,dominatio impe
 libertas,29,30,seruitus innato arbitrium dominatio castigo milito,imperium dominatio dominor servio seruio seruitus subdo,11
 subdo,16,25,rego dominor dominatio oboedio seruio servio,imperium dominatio impero dominor rego servio seruio oboedio obtempero,0
 seruitium,27,29,imperium famula famulo ingenuus dominatio praeclaris,imperium dominatio impero dominor oboedio subdo,10
+administratio,21,28,administro gubernatio uniuersitas universitas infimus ordinatio,rego gubernatio,7
